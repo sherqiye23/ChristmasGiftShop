@@ -1,42 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="az">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- bura diger meta tagler gelecek -->
     <title>Christ - Christmas Gift Shop HTML Template</title>
-    <link rel="icon" href="data:,">
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" type="image/x-icon">
+    <!-- my css -->
     <link rel="stylesheet" href="./assets/css/base.css">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- tailwind -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
-    <header class="">
-        <div class="max-w-[1300px] mx-auto my-0 py-7">
-            <div class="flex justify-between items-center">
-                <div class="flex gap-3 ">
-                    <span>a</span>
-                    <span>a</span>
-                    <span>a</span>
-                    <span>a</span>
-                    <span>a</span>
+    <header>
+        <div class="max-w-[1200px] mx-auto my-0 py-7 px-4">
+            <!-- first header -->
+            <div class="flex justify-between items-center flex-col gap-5 md:flex-row">
+                <div class="flex gap-3 text-[#7b7b7b]">
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300"><i class="fa-brands fa-facebook-f"></i></span>
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300"><i class="fa-brands fa-twitter"></i></span>
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300"><i class="fa-brands fa-linkedin-in"></i></span>
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300"><i class="fa-brands fa-instagram"></i></span>
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300"><i class="fa-brands fa-pinterest-p"></i></span>
                 </div>
                 <div>
                     <img src="./assets/images/logo.png" alt="logo">
                 </div>
-                <div class="flex gap-3 justify-center items-center text-xs text-gray-400">
-                    <span class="cursor-pointer">MY ACCOUNT</span>
-                    <span class="cursor-pointer">WISHLIST</span>
-                    <span class="cursor-pointer">a <sup>2</sup></span>
+                <div class="flex gap-3 justify-center items-center text-xs text-[#7b7b7b] font-semibold">
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300">MY ACCOUNT</span>
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300">WISHLIST</span>
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <sup>2</sup>
+                    </span>
                 </div>
             </div>
-            <div class="flex justify-between items-center">
-
+            <!-- second header -->
+            <div class="flex justify-between items-center border-t border-[#7b7b7b] border-dashed mt-5 py-5">
+                <div class="font-semibold text-[#7b7b7b] block md:hidden">
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300"><i class="fa-solid fa-bars"></i></span>
+                </div>
+                <div class="md:flex gap-7 justify-center items-center font-semibold text-[#7b7b7b] hidden">
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300">HOME</span>
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300">SHOP</span>
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300">ABOUT</span>
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300">PAGES</span>
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300">BLOG</span>
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300">CONTACT</span>
+                </div>
+                <div class="text-[#7b7b7b]">
+                    <span class="cursor-pointer hover:text-[#E11515] transition duration-300"><i class="fa-solid fa-magnifying-glass"></i></span>
+                </div>
             </div>
         </div>
     </header>
-    
-    hello world
-    <a class="text-3xl" href="./pages/shop.html">SHOP</a>
-    <a href="./pages/contact.html">Contact</a>
-    <a href="./pages/productDetail.html">detail</a>
 </body>
 </html>
