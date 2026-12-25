@@ -1,0 +1,26 @@
+.scrolled {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 5;
+    background-color: white;
+    margin: 0;
+    border: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+@media (max-width: 767px) {
+    .scrolled #stickyLogo {
+        order: 1;
+        margin-right: auto;
+    }
+
+    .scrolled #searchIcon {
+        order: 2;
+    }
+
+    .scrolled #hamburgerMenu {
+        order: 3;
+        margin-left: 20px;
+    }
+}
