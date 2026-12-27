@@ -79,7 +79,36 @@
     </header>
 
     <main>
-        <section id="carousel"></section>
+        <section id="carousel">
+            <div id="carouselBg" class="bg-[url(/assets/images/index-page/slider1-1.jpg)] bg-no-repeat bg-center">
+                <div class="max-w-responsive md:max-w-[800px] mx-auto py-[100px] text-textColor">
+                    <div class="overflow-hidden h-[350px]">
+                        <div class="flex h-full transition-transform duration-700">
+                            <div class="text-white min-w-full h-full flex flex-col justify-center items-center gap-5">
+                                <h1 class="text-3xl md:text-5xl font-bold">Save 25%</h1>
+                                <h1 class="text-5xl md:text-7xl font-bold">Christmas Sale</h1>
+                                <p class="text-center md:text-xl">There are many variations of passages of Lorem Ipsum
+                                    available, but the majority have suffered alteration in some form, by injected
+                                    humour, or randomised words which.</p>
+                                <button
+                                    class="font-semibold px-7 py-2 rounded-lg border-white border-2 hover:bg-white hover:text-red-600 transition duration-300 cursor-pointer">LEARN
+                                    MORE</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-center items-center gap-3 mt-5 md:mt-15">
+                        <button
+                            class="carousel-dot w-6 h-6 rounded-full border border-white flex justify-center items-center cursor-pointer">
+                            <span class="w-2.5 h-2.5 rounded-full bg-white"></span>
+                        </button>
+                        <button
+                            class="carousel-dot w-6 h-6 rounded-full border border-white flex justify-center items-center cursor-pointer">
+                            <span class="w-2.5 h-2.5 rounded-full bg-transparent"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
         <section id="discount-opportunities">
             <div class="bg-sectionBgColor">
                 <div
@@ -257,13 +286,15 @@
             </div>
         </section>
         <section id="customer-reviews">
-            <div class="bg-sectionBgColor2 px-4 bg-[url(/assets/images/index-page/testimonial.png)] bg-no-repeat bg-center">
+            <div
+                class="bg-sectionBgColor2 px-4 bg-[url(/assets/images/index-page/testimonial.png)] bg-no-repeat bg-center">
                 <div class="max-w-responsive md:max-w-[750px] mx-auto py-[100px] text-textColor">
                     <h1 class="text-center font-bold text-3xl mb-16">Customer Reviews</h1>
                     <div class="overflow-hidden h-[350px]">
                         <div id="reviewSlider" class="flex h-full transition-transform duration-700">
                             <div class="min-w-full h-full flex flex-col justify-center items-center gap-7">
-                                <img class="rounded-full" src="./assets/images/index-page/profile-picture.jpg" alt="profile picture">
+                                <img class="rounded-full" src="./assets/images/index-page/profile-picture.jpg"
+                                    alt="profile picture">
                                 <p class="text-center text-lg italic">
                                     But I must explain to you how all this mistaken idea of denouncing pleasure and
                                     praising pain was born and I will give you a complete account of the system.
@@ -273,7 +304,8 @@
                         </div>
                     </div>
                     <div class="flex justify-center items-center gap-5 mt-16">
-                        <button class="review-dot w-2 h-2 rounded-full bg-gray-500 cursor-pointer ring-1 ring-gray-500 ring-offset-4"></button>
+                        <button
+                            class="review-dot w-2 h-2 rounded-full bg-gray-500 cursor-pointer ring-1 ring-gray-500 ring-offset-4"></button>
                         <button class="review-dot w-2 h-2 rounded-full bg-gray-500 cursor-pointer"></button>
                         <button class="review-dot w-2 h-2 rounded-full bg-gray-500 cursor-pointer"></button>
                     </div>

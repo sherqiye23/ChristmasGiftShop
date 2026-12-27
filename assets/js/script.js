@@ -11,6 +11,38 @@ window.addEventListener("scroll", function () {
     }
 });
 
+// index page slider 1
+const carouselBg = document.getElementById("carouselBg");
+const carouselDots = document.querySelectorAll(".carousel-dot");
+
+const images = [
+    "/assets/images/index-page/slider1-1.jpg",
+    "/assets/images/index-page/slider1-2.jpg"
+];
+
+let carouselIndex = 0;
+
+function showCarousel(index) {
+    carouselIndex = index;
+
+    carouselBg.style.backgroundImage = `url(${images[index]})`;
+
+    carouselDots.forEach(dot => {
+        dot.firstElementChild.classList.remove("bg-white");
+        dot.firstElementChild.classList.add("bg-transparent");
+    });
+
+    carouselDots[index].firstElementChild.classList.remove("bg-transparent");
+    carouselDots[index].firstElementChild.classList.add("bg-white");
+}
+
+carouselDots.forEach((dot, index) => {
+    dot.addEventListener("click", () => {
+        showCarousel(index);
+    });
+});
+
+
 // index page slider 2
 const reviewSlider = document.getElementById("reviewSlider");
 const reviewDots = document.querySelectorAll(".review-dot");
