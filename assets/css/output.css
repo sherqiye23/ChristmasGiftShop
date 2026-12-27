@@ -8,8 +8,6 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-red-100: oklch(93.6% 0.032 17.717);
-    --color-red-300: oklch(80.8% 0.114 19.571);
     --color-red-600: oklch(57.7% 0.245 27.325);
     --color-white: #fff;
     --spacing: 0.25rem;
@@ -28,8 +26,6 @@
     --text-3xl--line-height: calc(2.25 / 1.875);
     --text-4xl: 2.25rem;
     --text-4xl--line-height: calc(2.5 / 2.25);
-    --text-5xl: 3rem;
-    --text-5xl--line-height: 1;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
     --radius-md: 0.375rem;
@@ -40,7 +36,9 @@
     --container-main: 1200px;
     --color-footerBg: #242424;
     --color-border: #7b7b7b;
+    --color-textColor: #4D4D4D;
     --color-primaryGreen: #83a931;
+    --color-sectionBgColor: #EFF2F5;
   }
 }
 @layer base {
@@ -198,38 +196,17 @@
   .relative {
     position: relative;
   }
+  .top-0 {
+    top: 0px;
+  }
   .top-1 {
     top: var(--spacing);
   }
   .top-1\/2 {
     top: calc(1 / 2 * 100%);
   }
-  .right-0 {
-    right: 0px;
-  }
-  .right-1 {
-    right: var(--spacing);
-  }
-  .right-2 {
-    right: calc(var(--spacing) * 2);
-  }
-  .right-3 {
-    right: calc(var(--spacing) * 3);
-  }
-  .right-3\/5 {
-    right: calc(3 / 5 * 100%);
-  }
-  .right-5 {
-    right: calc(var(--spacing) * 5);
-  }
   .right-8 {
     right: calc(var(--spacing) * 8);
-  }
-  .right-10 {
-    right: calc(var(--spacing) * 10);
-  }
-  .right-px {
-    right: 1px;
   }
   .left-8 {
     left: calc(var(--spacing) * 8);
@@ -243,11 +220,17 @@
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
   }
+  .mt-4 {
+    margin-top: calc(var(--spacing) * 4);
+  }
   .mt-5 {
     margin-top: calc(var(--spacing) * 5);
   }
   .mt-6 {
     margin-top: calc(var(--spacing) * 6);
+  }
+  .mb-\[50px\] {
+    margin-bottom: 50px;
   }
   .block {
     display: block;
@@ -267,8 +250,17 @@
   .table {
     display: table;
   }
+  .h-\[40px\] {
+    height: 40px;
+  }
   .w-3xs {
     width: var(--container-3xs);
+  }
+  .w-\[40px\] {
+    width: 40px;
+  }
+  .w-\[150px\] {
+    width: 150px;
   }
   .w-full {
     width: 100%;
@@ -299,6 +291,9 @@
   .grid-cols-1 {
     grid-template-columns: repeat(1, minmax(0, 1fr));
   }
+  .grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
   .grid-cols-\[80px_1fr\] {
     grid-template-columns: 80px 1fr;
   }
@@ -313,6 +308,9 @@
   }
   .justify-center {
     justify-content: center;
+  }
+  .gap-1 {
+    gap: var(--spacing);
   }
   .gap-2 {
     gap: calc(var(--spacing) * 2);
@@ -331,6 +329,27 @@
   }
   .gap-7 {
     gap: calc(var(--spacing) * 7);
+  }
+  .gap-x-4 {
+    column-gap: calc(var(--spacing) * 4);
+  }
+  .gap-x-5 {
+    column-gap: calc(var(--spacing) * 5);
+  }
+  .gap-y-1 {
+    row-gap: var(--spacing);
+  }
+  .gap-y-3 {
+    row-gap: calc(var(--spacing) * 3);
+  }
+  .gap-y-7 {
+    row-gap: calc(var(--spacing) * 7);
+  }
+  .gap-y-10 {
+    row-gap: calc(var(--spacing) * 10);
+  }
+  .rounded-full {
+    border-radius: calc(infinity * 1px);
   }
   .rounded-md {
     border-radius: var(--radius-md);
@@ -361,6 +380,9 @@
   .border-border {
     border-color: var(--color-border);
   }
+  .border-primaryGreen {
+    border-color: var(--color-primaryGreen);
+  }
   .border-red-600 {
     border-color: var(--color-red-600);
   }
@@ -370,80 +392,23 @@
   .bg-footerBg {
     background-color: var(--color-footerBg);
   }
-  .bg-red-100 {
-    background-color: var(--color-red-100);
+  .bg-sectionBgColor {
+    background-color: var(--color-sectionBgColor);
   }
-  .bg-red-300 {
-    background-color: var(--color-red-300);
-  }
-  .bg-\[url\(\"\.\/assets\/images\/index-page\/footer-bg\.png\"\)\] {
-    background-image: url("./assets/images/index-page/footer-bg.png");
-  }
-  .bg-\[url\(\'\.\/assets\/images\/index-page\/footer-bg\.png\'\)\] {
-    background-image: url('./assets/images/index-page/footer-bg.png');
-  }
-  .bg-\[url\(\'C\:\\Users\\serqi\\Desktop\\ChristmasGiftShop\\assets\\images\\index-page\\footer-bg\.png\'\)\] {
-    background-image: url('C:\Users\serqi\Desktop\ChristmasGiftShop\assets\images\index-page\footer-bg.png');
-  }
-  .bg-\[url\(\)\] {
-    background-image: url();
-  }
-  .bg-\[url\(\.\.\/assets\/images\/index-page\/footer-bg\.png\)\] {
-    background-image: url(../assets/images/index-page/footer-bg.png);
-  }
-  .bg-\[url\(\.\/assets\)\] {
-    background-image: url(./assets);
-  }
-  .bg-\[url\(\.\/assets\/images\/\)\] {
-    background-image: url(./assets/images/);
-  }
-  .bg-\[url\(\.\/assets\/images\/footer-bg\.png\)\] {
-    background-image: url(./assets/images/footer-bg.png);
-  }
-  .bg-\[url\(\.\/assets\/images\/index\)\] {
-    background-image: url(./assets/images/index);
-  }
-  .bg-\[url\(\.\/assets\/images\/index-page\/\.\/assets\/images\/index-page\/footer-bg\.png\)\] {
-    background-image: url(./assets/images/index-page/./assets/images/index-page/footer-bg.png);
-  }
-  .bg-\[url\(\.\/assets\/images\/index-page\/footer-bg\.png\)\] {
-    background-image: url(./assets/images/index-page/footer-bg.png);
-  }
-  .bg-\[url\(\.\/assets\/images\/index-page\/footer-logo\.png\)\] {
-    background-image: url(./assets/images/index-page/footer-logo.png);
-  }
-  .bg-\[url\(\.\/assets\/images\/index-page\\footer-bg\.png\)\] {
-    background-image: url(./assets/images/index-page\footer-bg.png);
-  }
-  .bg-\[url\(\.\/assets\/images\\index-page\\footer-bg\.png\)\] {
-    background-image: url(./assets/images\index-page\footer-bg.png);
-  }
-  .bg-\[url\(\.\/assets\\images\\index-page\\footer-bg\.png\)\] {
-    background-image: url(./assets\images\index-page\footer-bg.png);
-  }
-  .bg-\[url\(\.\\assets\\images\\index-page\\footer-bg\.png\)\] {
-    background-image: url(.\assets\images\index-page\footer-bg.png);
-  }
-  .bg-\[url\(\/assets\/images\/footer-bg\.png\)\] {
-    background-image: url(/assets/images/footer-bg.png);
-  }
-  .bg-\[url\(\/assets\/images\/index-page\/discount1\.jpg\)\] {
-    background-image: url(/assets/images/index-page/discount1.jpg);
-  }
-  .bg-\[url\(\/assets\/images\/index-page\/discount1\.jpgfooter-bg\.png\)\] {
-    background-image: url(/assets/images/index-page/discount1.jpgfooter-bg.png);
-  }
-  .bg-\[url\(\/assets\/images\/index-page\/discount1footer-bg\.png\)\] {
-    background-image: url(/assets/images/index-page/discount1footer-bg.png);
-  }
-  .bg-\[url\(\/assets\/images\/index-page\/discount2\.jpg\)\] {
-    background-image: url(/assets/images/index-page/discount2.jpg);
+  .bg-textColor {
+    background-color: var(--color-textColor);
   }
   .bg-\[url\(\/assets\/images\/index-page\/footer-bg\.png\)\] {
     background-image: url(/assets/images/index-page/footer-bg.png);
   }
+  .bg-\[url\(\/assets\/images\/index-page\/section-title-bg\.png\)\] {
+    background-image: url(/assets/images/index-page/section-title-bg.png);
+  }
   .bg-bottom-right {
     background-position: right bottom;
+  }
+  .bg-center {
+    background-position: center;
   }
   .bg-no-repeat {
     background-repeat: no-repeat;
@@ -451,14 +416,14 @@
   .p-4 {
     padding: calc(var(--spacing) * 4);
   }
+  .p-5 {
+    padding: calc(var(--spacing) * 5);
+  }
   .px-4 {
     padding-inline: calc(var(--spacing) * 4);
   }
   .px-6 {
     padding-inline: calc(var(--spacing) * 6);
-  }
-  .py-1 {
-    padding-block: var(--spacing);
   }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
@@ -472,6 +437,9 @@
   .py-\[100px\] {
     padding-block: 100px;
   }
+  .pb-\[80px\] {
+    padding-bottom: 80px;
+  }
   .text-center {
     text-align: center;
   }
@@ -479,17 +447,9 @@
     font-size: var(--text-2xl);
     line-height: var(--tw-leading, var(--text-2xl--line-height));
   }
-  .text-3xl {
-    font-size: var(--text-3xl);
-    line-height: var(--tw-leading, var(--text-3xl--line-height));
-  }
   .text-4xl {
     font-size: var(--text-4xl);
     line-height: var(--tw-leading, var(--text-4xl--line-height));
-  }
-  .text-5xl {
-    font-size: var(--text-5xl);
-    line-height: var(--tw-leading, var(--text-5xl--line-height));
   }
   .text-sm {
     font-size: var(--text-sm);
@@ -514,20 +474,14 @@
   .text-\[\#7b7b7b\] {
     color: #7b7b7b;
   }
-  .text-\[\#333\] {
-    color: #333;
-  }
-  .text-footerBg {
-    color: var(--color-footerBg);
-  }
   .text-primaryGreen {
     color: var(--color-primaryGreen);
   }
-  .text-red-300 {
-    color: var(--color-red-300);
-  }
   .text-red-600 {
     color: var(--color-red-600);
+  }
+  .text-textColor {
+    color: var(--color-textColor);
   }
   .text-white {
     color: var(--color-white);
@@ -552,20 +506,16 @@
     --tw-duration: 500ms;
     transition-duration: 500ms;
   }
-  :is(.\*\:grid-cols-1 > *) {
-    grid-template-columns: repeat(1, minmax(0, 1fr));
-  }
   @media (hover: hover) {
     .hover\:translate-x-1\/6:hover {
       --tw-translate-x: calc(1 / 6 * 100%);
       translate: var(--tw-translate-x) var(--tw-translate-y);
     }
-    .hover\:border:hover {
-      border-style: var(--tw-border-style);
-      border-width: 1px;
+    .hover\:border-textColor:hover {
+      border-color: var(--color-textColor);
     }
-    .hover\:border-footerBg:hover {
-      border-color: var(--color-footerBg);
+    .hover\:bg-primaryGreen:hover {
+      background-color: var(--color-primaryGreen);
     }
     .hover\:bg-white:hover {
       background-color: var(--color-white);
@@ -573,14 +523,14 @@
     .hover\:text-\[\#E11515\]:hover {
       color: #E11515;
     }
-    .hover\:text-footerBg:hover {
-      color: var(--color-footerBg);
-    }
     .hover\:text-primaryGreen:hover {
       color: var(--color-primaryGreen);
     }
     .hover\:text-red-600:hover {
       color: var(--color-red-600);
+    }
+    .hover\:text-textColor:hover {
+      color: var(--color-textColor);
     }
   }
   @media (width >= 40rem) {
@@ -619,9 +569,6 @@
     }
     .md\:max-w-main {
       max-width: var(--container-main);
-    }
-    .md\:grid-cols-2 {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .md\:grid-cols-4 {
       grid-template-columns: repeat(4, minmax(0, 1fr));
