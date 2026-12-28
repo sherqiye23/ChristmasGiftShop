@@ -11,6 +11,26 @@ window.addEventListener("scroll", function () {
     }
 });
 
+// fixed button
+const scrollButton = document.getElementById("fixed-scroll-button");
+
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 250) {
+        scrollButton.classList.remove("hidden");
+        scrollButton.classList.add("flex");
+    } else {
+        scrollButton.classList.add("hidden");
+        scrollButton.classList.remove("flex");
+    }
+});
+
+scrollButton.addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
 // index page slider 1
 const carouselBg = document.getElementById("carouselBg");
 const carouselDots = document.querySelectorAll(".carousel-dot");
