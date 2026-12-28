@@ -1,12 +1,341 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- bura diger meta tagler gelecek -->
     <title>Christ - Christmas Gift Shop HTML Template</title>
-    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="shortcut icon" href="../assets/images/favicon.ico/" type="image/x-icon">
+    <!-- my css -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/index-page.css">
+    <link rel="stylesheet" href="../assets/css/output.css">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- my js -->
+    <script src="../assets/js/script.js" defer></script>
 </head>
+
 <body>
-    shop page
+    <header>
+        <div class="max-w-main mx-auto my-0 py-7 px-4">
+            <!-- first header -->
+            <div class="flex justify-between items-center flex-col gap-5 md:flex-row">
+                <div class="flex gap-3 text-border">
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
+                            class="fa-brands fa-facebook-f"></i></span>
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
+                            class="fa-brands fa-twitter"></i></span>
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
+                            class="fa-brands fa-linkedin-in"></i></span>
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
+                            class="fa-brands fa-instagram"></i></span>
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
+                            class="fa-brands fa-pinterest-p"></i></span>
+                </div>
+                <div>
+                    <img src="../assets/images/logo.png" alt="logo">
+                </div>
+                <div class="flex gap-3 justify-center items-center text-xs text-border font-semibold">
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300">MY ACCOUNT</span>
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300">WISHLIST</span>
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <sup>2</sup>
+                    </span>
+                </div>
+            </div>
+            <!-- second header -->
+            <div id="secondHeader" class="mt-5">
+                <div
+                    class="max-w-main mx-auto p-4 flex justify-between items-center border-t border-border border-dashed">
+                    <div id="stickyLogo" class="hidden">
+                        <img src="../assets/images/logo.png" alt="logo">
+                    </div>
+                    <div id="hamburgerMenu" class="font-semibold text-border block md:hidden">
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
+                                class="fa-solid fa-bars"></i></span>
+                    </div>
+                    <div class="md:flex gap-7 justify-center items-center font-semibold text-border hidden">
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a
+                                href="../index.html">HOME</a></span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a
+                                href="./shop.html">SHOP</a></span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">ABOUT</span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">PAGES</span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">BLOG</span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a
+                                href="./contact.html">CONTACT</a></span>
+                    </div>
+                    <div id="searchIcon" class="text-border">
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="shop-page-banner">
+            <div class="bg-[url(/assets/images/shop-page/shop-page-banner.jpg)] bg-no-repeat bg-center">
+                <div class="max-w-responsive md:max-w-200 mx-auto py-25">
+                    <div class="h-50">
+                        <div class="flex h-full justify-center items-center text-white">
+                            <h1 class="text-2xl md:text-4xl font-bold">SHOP PAGE</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="featured-products">
+            <div class="bg-sectionBgColor">
+                <div class="max-w-responsive md:max-w-main mx-auto my-0 py-20 px-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-10 gap-x-5">
+                        <div>
+                            <div class="relative">
+                                <img class="w-full cursor-pointer"
+                                    src="../assets/images/index-page/product1-holidayCandle.jpg" alt="holiday candle">
+                                <div class="flex items-center justify-between absolute top-0 w-full p-5">
+                                    <button
+                                        class="cursor-pointer bg-textColor text-white w-10 h-10 rounded-full hover:bg-primaryGreen transition duration-300">
+                                        <i class="fa-regular fa-heart"></i>
+                                    </button>
+                                    <span class="text-primaryGreen border-b border-primaryGreen">New</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-1">
+                                <h3
+                                    class="cursor-pointer text-textColor font-bold text-xl hover:text-primaryGreen transition duration-300 mt-4">
+                                    Holiday Candle</h3>
+                                <span class="text-textColor font-200 text-xs">Catalog</span>
+                                <span class="text-textColor font-bold text-xl">$38</span>
+                                <button
+                                    class="cursor-pointer w-37.5 bg-textColor text-white px-4 py-2 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 mt-4">Add
+                                    to Cart</button>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="relative">
+                                <img class="w-full cursor-pointer"
+                                    src="../assets/images/index-page/product2-christmasTree.jpg" alt="christmas tree">
+                                <div class="flex items-center justify-between absolute top-0 w-full p-5">
+                                    <button
+                                        class="cursor-pointer bg-textColor text-white w-10 h-10 rounded-full hover:bg-primaryGreen transition duration-300">
+                                        <i class="fa-regular fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-1">
+                                <h3
+                                    class="cursor-pointer text-textColor font-bold text-xl hover:text-primaryGreen transition duration-300 mt-4">
+                                    Christmas Tree</h3>
+                                <span class="text-textColor font-200 text-xs">Catalog</span>
+                                <span class="text-textColor font-bold text-xl">$38</span>
+                                <button
+                                    class="cursor-pointer w-37.5 bg-textColor text-white px-4 py-2 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 mt-4">Add
+                                    to Cart</button>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="relative">
+                                <img class="w-full cursor-pointer"
+                                    src="../assets/images/index-page/product3-santaClausDoll.jpg"
+                                    alt="santa claus doll">
+                                <div class="flex items-center justify-between absolute top-0 w-full p-5">
+                                    <button
+                                        class="cursor-pointer bg-textColor text-white w-10 h-10 rounded-full hover:bg-primaryGreen transition duration-300">
+                                        <i class="fa-regular fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-1">
+                                <h3
+                                    class="cursor-pointer text-textColor font-bold text-xl hover:text-primaryGreen transition duration-300 mt-4">
+                                    Santa Claus Doll</h3>
+                                <span class="text-textColor font-200 text-xs">Catalog</span>
+                                <span class="text-textColor font-bold text-xl">$38</span>
+                                <button
+                                    class="cursor-pointer w-37.5 bg-textColor text-white px-4 py-2 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 mt-4">Add
+                                    to Cart</button>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="relative">
+                                <img class="w-full cursor-pointer"
+                                    src="../assets/images/index-page/product4-holidayCap.jpg" alt="holiday candle">
+                                <div class="flex items-center justify-between absolute top-0 w-full p-5">
+                                    <button
+                                        class="cursor-pointer bg-textColor text-white w-10 h-10 rounded-full hover:bg-primaryGreen transition duration-300">
+                                        <i class="fa-regular fa-heart"></i>
+                                    </button>
+                                    <span class="text-primaryGreen border-b border-primaryGreen">New</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-1">
+                                <h3
+                                    class="cursor-pointer text-textColor font-bold text-xl hover:text-primaryGreen transition duration-300 mt-4">
+                                    Holiday Cap</h3>
+                                <span class="text-textColor font-200 text-xs">Catalog</span>
+                                <span class="text-textColor font-bold text-xl">$38</span>
+                                <button
+                                    class="cursor-pointer w-37.5 bg-textColor text-white px-4 py-2 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 mt-4">Add
+                                    to Cart</button>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="relative">
+                                <img class="w-full cursor-pointer"
+                                    src="../assets/images/index-page/product5-holidayDoll.jpg" alt="holiday doll">
+                                <div class="flex items-center justify-between absolute top-0 w-full p-5">
+                                    <button
+                                        class="cursor-pointer bg-textColor text-white w-10 h-10 rounded-full hover:bg-primaryGreen transition duration-300">
+                                        <i class="fa-regular fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-1">
+                                <h3
+                                    class="cursor-pointer text-textColor font-bold text-xl hover:text-primaryGreen transition duration-300 mt-4">
+                                    Holiday Doll</h3>
+                                <span class="text-textColor font-200 text-xs">Catalog</span>
+                                <span class="text-textColor font-bold text-xl">$38</span>
+                                <button
+                                    class="cursor-pointer w-37.5 bg-textColor text-white px-4 py-2 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 mt-4">Add
+                                    to Cart</button>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="relative">
+                                <img class="w-full cursor-pointer"
+                                    src="../assets/images/index-page/product6-holidayCandle2.jpg" alt="holiday candle">
+                                <div class="flex items-center justify-between absolute top-0 w-full p-5">
+                                    <button
+                                        class="cursor-pointer bg-textColor text-white w-10 h-10 rounded-full hover:bg-primaryGreen transition duration-300">
+                                        <i class="fa-regular fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-1">
+                                <h3
+                                    class="cursor-pointer text-textColor font-bold text-xl hover:text-primaryGreen transition duration-300 mt-4">
+                                    Holiday Candle</h3>
+                                <span class="text-textColor font-200 text-xs">Catalog</span>
+                                <span class="text-textColor font-bold text-xl">$38</span>
+                                <button
+                                    class="cursor-pointer w-37.5 bg-textColor text-white px-4 py-2 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 mt-4">Add
+                                    to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-center items-center gap-7 italic mt-12.5 text-textColor">
+                        <span class="flex justify-center items-center rounded-sm w-7 h-7 bg-sliderNum cursor-pointer">1</span>
+                        <span class="cursor-pointer">2</span>
+                        <span class="cursor-pointer">3</span>
+                        <span class="cursor-pointer">4</span>
+                        <span class="cursor-pointer">5</span>
+                        <span class="cursor-pointer">6</span>
+                        <span class="text-sm flex justify-center items-center text-white bg-textColor rounded-sm w-7 h-7 hover:bg-primaryGreen cursor-pointer">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div
+            class="bg-footerBg text-white px-4 bg-[url(/assets/images/index-page/footer-bg.png)] bg-no-repeat bg-bottom-right">
+            <div class="max-w-responsive md:max-w-main mx-auto my-0">
+                <div class="grid grid-col-1 md:grid-cols-4 lg:grid-cols-6 gap-4 py-25">
+                    <div class="md:col-span-2 flex flex-col gap-4">
+                        <div class="w-3xs"><img src="../assets/images/index-page/footer-logo.png" alt="footer logo">
+                        </div>
+                        <p class="text-sm">Contrary to popular belief, Lorem Ipsum is nosimply random text. It has roots
+                            in a piece of classical Latin literature from 45 BC, making it over Lorem Ipsum is nosimply
+                            random text.</p>
+                    </div>
+                    <div class="md:col-span-1 flex flex-col gap-4">
+                        <h3 class="font-semibold text-2xl">Information</h3>
+                        <ul class="text-sm flex flex-col gap-2">
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">About
+                                    us</a></li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Services</a>
+                            </li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Team
+                                    member</a></li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Clinet</a>
+                            </li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Portfolio</a>
+                            </li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Contact
+                                    us</a></li>
+                        </ul>
+                    </div>
+                    <div class="md:col-span-1 flex flex-col gap-4">
+                        <h3 class="font-semibold text-2xl">Categories</h3>
+                        <ul class="text-sm flex flex-col gap-2">
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Costumes</a>
+                            </li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Lights</a>
+                            </li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Lights</a>
+                            </li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Christmas
+                                    Trees</a></li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Decorations</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="md:col-span-2 flex flex-col gap-4">
+                        <h3 class="font-semibold text-2xl">Contact Us</h3>
+                        <ul class="flex flex-col gap-2 text-sm">
+                            <li class="grid grid-cols-[80px_1fr]">
+                                <span class="font-semibold">Address:</span>
+                                <span>ur address goes here, street Crossroad 123</span>
+                            </li>
+                            <li class="grid grid-cols-[80px_1fr]">
+                                <span class="font-semibold">Phone:</span>
+                                <span>+99 859 658 589 . +69 587 456 25</span>
+                            </li>
+                            <li class="grid grid-cols-[80px_1fr]">
+                                <span class="font-semibold">Fax:</span>
+                                <span>+55 784 7585 . +985 698 586</span>
+                            </li>
+                            <li class="grid grid-cols-[80px_1fr]">
+                                <span class="font-semibold">Email:</span>
+                                <span>christ@email.com</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="font-semibold text-center py-3 border-t border-border">Powered by <a
+                        href="https://hasthemes.com/" class="text-primaryGreen">HasTech</a>.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- fixed scroll button -->
+    <div id="fixed-scroll-button"
+        class="hidden w-10 h-10 bg-primaryGreen text-white text-xl items-center justify-center fixed bottom-5 sm:bottom-10 right-5 sm:right-10 cursor-pointer">
+        <i class="fa-solid fa-chevron-up"></i></div>
 </body>
+
 </html>
