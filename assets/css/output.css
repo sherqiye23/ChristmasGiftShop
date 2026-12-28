@@ -738,6 +738,12 @@
     outline-style: none;
   }
   @media (width >= 40rem) {
+    .sm\:right-10 {
+      right: calc(var(--spacing) * 10);
+    }
+    .sm\:bottom-10 {
+      bottom: calc(var(--spacing) * 10);
+    }
     .sm\:mt-6 {
       margin-top: calc(var(--spacing) * 6);
     }
