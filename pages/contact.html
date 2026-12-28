@@ -1,12 +1,233 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- bura diger meta tagler gelecek -->
     <title>Christ - Christmas Gift Shop HTML Template</title>
-    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="shortcut icon" href="../assets/images/favicon.ico" type="image/x-icon">
+    <!-- my css -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/index-page.css">
+    <link rel="stylesheet" href="../assets/css/output.css">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- my js -->
+    <script src="../assets/js/script.js" defer></script>
 </head>
+
 <body>
-    contact page
+    <header>
+        <div class="max-w-main mx-auto my-0 py-7 px-4">
+            <!-- first header -->
+            <div class="flex justify-between items-center flex-col gap-5 md:flex-row">
+                <div class="flex gap-3 text-border">
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
+                            class="fa-brands fa-facebook-f"></i></span>
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
+                            class="fa-brands fa-twitter"></i></span>
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
+                            class="fa-brands fa-linkedin-in"></i></span>
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
+                            class="fa-brands fa-instagram"></i></span>
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
+                            class="fa-brands fa-pinterest-p"></i></span>
+                </div>
+                <div>
+                    <img src="../assets/images/logo.png" alt="logo">
+                </div>
+                <div class="flex gap-3 justify-center items-center text-xs text-border font-semibold">
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300">MY ACCOUNT</span>
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300">WISHLIST</span>
+                    <span class="cursor-pointer hover:text-hoverRed transition duration-300">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <sup>2</sup>
+                    </span>
+                </div>
+            </div>
+            <!-- second header -->
+            <div id="secondHeader" class="mt-5">
+                <div
+                    class="max-w-main mx-auto p-4 flex justify-between items-center border-t border-border border-dashed">
+                    <div id="stickyLogo" class="hidden">
+                        <img src="../assets/images/logo.png" alt="logo">
+                    </div>
+                    <div id="hamburgerMenu" class="font-semibold text-border block md:hidden">
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
+                                class="fa-solid fa-bars"></i></span>
+                    </div>
+                    <div class="md:flex gap-7 justify-center items-center font-semibold text-border hidden">
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a
+                                href="../index.html">HOME</a></span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a
+                                href="./shop.html">SHOP</a></span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">ABOUT</span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">PAGES</span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">BLOG</span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a
+                                href="./contact.html">CONTACT</a></span>
+                    </div>
+                    <div id="searchIcon" class="text-border">
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="contact-page-banner">
+            <div class="bg-[url(/assets/images/shop-page/shop-page-banner.jpg)] bg-no-repeat bg-center">
+                <div class="max-w-responsive md:max-w-200 mx-auto py-25">
+                    <div class="h-50">
+                        <div class="flex h-full justify-center items-center text-white">
+                            <h1 class="text-2xl md:text-4xl font-bold">CONTACT US</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact-map">
+            <div class="flex flex-col relative">
+                <div class="h-85"></div>
+                <div class="w-full h-150 relative">
+                    <iframe class="w-full h-full block border-0"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3039.4286748536797!2d49.85137057588514!3d40.377190871446174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40307d079efb5163%3A0xc20aa51a5f0b5e01!2sCode%20Academy!5e0!3m2!1sen!2saz!4v1798485986109!5m2!1sen!2saz"
+                         allowfullscreen 
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    <div class="absolute bg-black opacity-50 h-full w-full top-0 left-0 pointer-events-none"></div>
+                </div>
+                <div class="absolute top-1/3 left-1/2 -translate-1/2 bg-white shadow-[0_0_15px_rgba(0,0,0,0.1)] grid grid-cols-1 lg:grid-cols-2 gap-12 p-8 md:p-20 text-textColor max-w-250 w-full">
+                    <div class="flex flex-col gap-7">
+                        <h2 class="text-xl font-medium">Contact Info</h2>
+                        <p class="text-sm">
+                            It is a long established fact that reader will be
+                            distracted by the readable content of a page
+                            when looking at its layout.
+                        </p>
+                        <ul class="flex flex-col gap-2 text-sm">
+                            <li><span class="font-medium mr-2">Address:</span>House 09, Road 3, Dhaka</li>
+                            <li><span class="font-medium mr-2">Email:</span>christ@email.com</li>
+                            <li><span class="font-medium mr-2">Phone:</span>+99 854 785 65</li>
+                        </ul>
+                        <div class="flex items-center gap-7 text-border text-sm">
+                            <i class="fa-brands fa-facebook-f cursor-pointer hover:text-hoverRed transition duration-300"></i>
+                            <i class="fa-brands fa-twitter cursor-pointer hover:text-hoverRed transition duration-300"></i>
+                            <i class="fa-brands fa-instagram cursor-pointer hover:text-hoverRed transition duration-300"></i>
+                            <i class="fa-brands fa-pinterest-p cursor-pointer hover:text-hoverRed transition duration-300"></i>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col gap-7">
+                        <h2 class="text-xl font-medium">Send Your Message</h2>
+                        <form class="flex flex-col gap-3">
+                            <input type="text" placeholder="Your Name" class="w-full border border-border/20 px-5 py-1 outline-none focus:border-border">
+                            <input type="email" placeholder="Your Email" class="w-full border border-border/20 px-5 py-1 outline-none focus:border-border">
+                            <textarea placeholder="Your Message" class="w-full h-28 border border-border/20 px-5 py-1 outline-none focus:border-border resize-none"></textarea>
+                            <button type="submit" class="self-start border border-border/20 px-10 py-1 cursor-pointer hover:bg-hoverRed hover:text-white hover:border-hoverRed transition duration-300">
+                                SUBMIT
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div
+            class="bg-footerBg text-white px-4 bg-[url(/assets/images/index-page/footer-bg.png)] bg-no-repeat bg-bottom-right">
+            <div class="max-w-responsive md:max-w-main mx-auto my-0">
+                <div class="grid grid-col-1 md:grid-cols-4 lg:grid-cols-6 gap-4 py-25">
+                    <div class="md:col-span-2 flex flex-col gap-4">
+                        <div class="w-3xs"><img src="../assets/images/index-page/footer-logo.png" alt="footer logo">
+                        </div>
+                        <p class="text-sm">Contrary to popular belief, Lorem Ipsum is nosimply random text. It has roots
+                            in a piece of classical Latin literature from 45 BC, making it over Lorem Ipsum is nosimply
+                            random text.</p>
+                    </div>
+                    <div class="md:col-span-1 flex flex-col gap-4">
+                        <h3 class="font-semibold text-2xl">Information</h3>
+                        <ul class="text-sm flex flex-col gap-2">
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">About
+                                    us</a></li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Services</a>
+                            </li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Team
+                                    member</a></li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Clinet</a>
+                            </li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Portfolio</a>
+                            </li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Contact
+                                    us</a></li>
+                        </ul>
+                    </div>
+                    <div class="md:col-span-1 flex flex-col gap-4">
+                        <h3 class="font-semibold text-2xl">Categories</h3>
+                        <ul class="text-sm flex flex-col gap-2">
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Costumes</a>
+                            </li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Lights</a>
+                            </li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Lights</a>
+                            </li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Christmas
+                                    Trees</a></li>
+                            <li><a href="#"
+                                    class="inline-block hover:text-primaryGreen hover:translate-x-1/6 transition duration-500">Decorations</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="md:col-span-2 flex flex-col gap-4">
+                        <h3 class="font-semibold text-2xl">Contact Us</h3>
+                        <ul class="flex flex-col gap-2 text-sm">
+                            <li class="grid grid-cols-[80px_1fr]">
+                                <span class="font-semibold">Address:</span>
+                                <span>ur address goes here, street Crossroad 123</span>
+                            </li>
+                            <li class="grid grid-cols-[80px_1fr]">
+                                <span class="font-semibold">Phone:</span>
+                                <span>+99 859 658 589 . +69 587 456 25</span>
+                            </li>
+                            <li class="grid grid-cols-[80px_1fr]">
+                                <span class="font-semibold">Fax:</span>
+                                <span>+55 784 7585 . +985 698 586</span>
+                            </li>
+                            <li class="grid grid-cols-[80px_1fr]">
+                                <span class="font-semibold">Email:</span>
+                                <span>christ@email.com</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="font-semibold text-center py-3 border-t border-border">Powered by <a
+                        href="https://hasthemes.com/" class="text-primaryGreen">HasTech</a>.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- fixed scroll button -->
+    <div id="fixed-scroll-button"
+        class="hidden w-10 h-10 bg-primaryGreen text-white text-xl items-center justify-center fixed bottom-5 sm:bottom-10 right-5 sm:right-10 cursor-pointer">
+        <i class="fa-solid fa-chevron-up"></i>
+    </div>
 </body>
+
 </html>
