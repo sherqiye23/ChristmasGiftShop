@@ -17,6 +17,7 @@
         crossorigin="anonymous" referrerpolicy="no-referrer">
     <!-- my js -->
     <script src="../assets/js/script.js" defer></script>
+    <script src="../assets/js/localStorage.js" defer></script>
 </head>
 
 <body>
@@ -42,10 +43,24 @@
                 <div class="flex gap-3 justify-center items-center text-xs text-border font-semibold">
                     <span class="cursor-pointer hover:text-hoverRed transition duration-300">MY ACCOUNT</span>
                     <span class="cursor-pointer hover:text-hoverRed transition duration-300">WISHLIST</span>
-                    <span class="cursor-pointer hover:text-hoverRed transition duration-300">
-                        <i class="fa-solid fa-cart-shopping"></i>
-                        <sup>2</sup>
-                    </span>
+                    <div class="relative">
+                        <button id="cartIcon" class="cursor-pointer hover:text-hoverRed transition duration-300">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <sup id="cartCount">0</sup>
+                        </button>
+                        <div id="miniCart"
+                            class="hidden absolute top-full -right-15 sm:right-0 mt-3 w-75 sm:w-87.5 bg-white p-6 z-5 shadow-[0_0_15px_rgba(0,0,0,0.1)] text-textColor font-normal text-base">
+                            <div id="cartProducts" class="flex flex-col gap-5 max-h-80 overflow-y-auto">
+                            </div>
+                            <div class="flex justify-between items-center my-5">
+                                <span>TOTAL</span>
+                                <span id="cartTotal">$0.00</span>
+                            </div>
+                            <button
+                                class="w-full bg-hoverRed text-white py-3 font-bold cursor-pointer hover:bg-red-700 transition duration-300">CHECK
+                                OUT</button>
+                        </div>
+                    </div>
                 </div>
             </div>
             <!-- second header -->
@@ -75,7 +90,7 @@
                             <div class="max-w-main mx-auto flex justify-end items-center">
                                 <div class="relative w-full">
                                     <input type="text" placeholder="Search..."
-                                        class="w-full border border-border/20 py-2 px-2 outline-none text-textColor">
+                                        class="w-full border border-border/20 py-1 px-2 outline-none text-textColor">
                                     <span
                                         class="hover:text-hoverRed transition duration-300 absolute right-4 top-1/2 -translate-y-1/2 text-textColor cursor-pointer">
                                         <i class="fa-solid fa-magnifying-glass"></i>
@@ -116,11 +131,11 @@
                 <div class="w-full h-150 relative">
                     <iframe class="w-full h-full block border-0"
                         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3039.4286748536797!2d49.85137057588514!3d40.377190871446174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40307d079efb5163%3A0xc20aa51a5f0b5e01!2sCode%20Academy!5e0!3m2!1sen!2saz!4v1798485986109!5m2!1sen!2saz"
-                         allowfullscreen 
-                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
                     <div class="absolute bg-black opacity-50 h-full w-full top-0 left-0 pointer-events-none"></div>
                 </div>
-                <div class="absolute top-1/3 left-1/2 -translate-1/2 bg-white shadow-[0_0_15px_rgba(0,0,0,0.1)] grid grid-cols-1 lg:grid-cols-2 gap-12 p-8 md:p-20 text-textColor max-w-250 w-full">
+                <div
+                    class="absolute top-1/3 left-1/2 -translate-1/2 bg-white shadow-[0_0_15px_rgba(0,0,0,0.1)] grid grid-cols-1 lg:grid-cols-2 gap-12 p-8 md:p-20 text-textColor max-w-250 w-full">
                     <div class="flex flex-col gap-7">
                         <h2 class="text-xl font-medium">Contact Info</h2>
                         <p class="text-sm">
@@ -134,20 +149,28 @@
                             <li><span class="font-medium mr-2">Phone:</span>+99 854 785 65</li>
                         </ul>
                         <div class="flex items-center gap-7 text-border text-sm">
-                            <i class="fa-brands fa-facebook-f cursor-pointer hover:text-hoverRed transition duration-300"></i>
-                            <i class="fa-brands fa-twitter cursor-pointer hover:text-hoverRed transition duration-300"></i>
-                            <i class="fa-brands fa-instagram cursor-pointer hover:text-hoverRed transition duration-300"></i>
-                            <i class="fa-brands fa-pinterest-p cursor-pointer hover:text-hoverRed transition duration-300"></i>
+                            <i
+                                class="fa-brands fa-facebook-f cursor-pointer hover:text-hoverRed transition duration-300"></i>
+                            <i
+                                class="fa-brands fa-twitter cursor-pointer hover:text-hoverRed transition duration-300"></i>
+                            <i
+                                class="fa-brands fa-instagram cursor-pointer hover:text-hoverRed transition duration-300"></i>
+                            <i
+                                class="fa-brands fa-pinterest-p cursor-pointer hover:text-hoverRed transition duration-300"></i>
                         </div>
                     </div>
 
                     <div class="flex flex-col gap-7">
                         <h2 class="text-xl font-medium">Send Your Message</h2>
                         <form class="flex flex-col gap-3">
-                            <input type="text" placeholder="Your Name" class="w-full border border-border/20 px-5 py-1 outline-none focus:border-border">
-                            <input type="email" placeholder="Your Email" class="w-full border border-border/20 px-5 py-1 outline-none focus:border-border">
-                            <textarea placeholder="Your Message" class="w-full h-28 border border-border/20 px-5 py-1 outline-none focus:border-border resize-none"></textarea>
-                            <button type="submit" class="self-start border border-border/20 px-10 py-1 cursor-pointer hover:bg-hoverRed hover:text-white hover:border-hoverRed transition duration-300">
+                            <input type="text" placeholder="Your Name"
+                                class="w-full border border-border/20 px-5 py-1 outline-none focus:border-border">
+                            <input type="email" placeholder="Your Email"
+                                class="w-full border border-border/20 px-5 py-1 outline-none focus:border-border">
+                            <textarea placeholder="Your Message"
+                                class="w-full h-28 border border-border/20 px-5 py-1 outline-none focus:border-border resize-none"></textarea>
+                            <button type="submit"
+                                class="self-start border border-border/20 px-10 py-1 cursor-pointer hover:bg-hoverRed hover:text-white hover:border-hoverRed transition duration-300">
                                 SUBMIT
                             </button>
                         </form>

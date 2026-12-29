@@ -18,6 +18,7 @@
     <!-- my js -->
     <script src="../assets/js/script.js" defer></script>
     <script src="../assets/js/detailPage.js" defer></script>
+    <script src="../assets/js/localStorage.js" defer></script>
 </head>
 
 <body>
@@ -43,10 +44,24 @@
                 <div class="flex gap-3 justify-center items-center text-xs text-border font-semibold">
                     <span class="cursor-pointer hover:text-hoverRed transition duration-300">MY ACCOUNT</span>
                     <span class="cursor-pointer hover:text-hoverRed transition duration-300">WISHLIST</span>
-                    <span class="cursor-pointer hover:text-hoverRed transition duration-300">
-                        <i class="fa-solid fa-cart-shopping"></i>
-                        <sup>2</sup>
-                    </span>
+                    <div class="relative">
+                        <button id="cartIcon" class="cursor-pointer hover:text-hoverRed transition duration-300">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <sup id="cartCount">0</sup>
+                        </button>
+                        <div id="miniCart"
+                            class="hidden absolute top-full -right-15 sm:right-0 mt-3 w-75 sm:w-87.5 bg-white p-6 z-5 shadow-[0_0_15px_rgba(0,0,0,0.1)] text-textColor font-normal text-base">
+                            <div id="cartProducts" class="flex flex-col gap-5 max-h-80 overflow-y-auto">
+                            </div>
+                            <div class="flex justify-between items-center my-5">
+                                <span>TOTAL</span>
+                                <span id="cartTotal">$0.00</span>
+                            </div>
+                            <button
+                                class="w-full bg-hoverRed text-white py-3 font-bold cursor-pointer hover:bg-red-700 transition duration-300">CHECK
+                                OUT</button>
+                        </div>
+                    </div>
                 </div>
             </div>
             <!-- second header -->
@@ -76,7 +91,7 @@
                             <div class="max-w-main mx-auto flex justify-end items-center">
                                 <div class="relative w-full">
                                     <input type="text" placeholder="Search..."
-                                        class="w-full border border-border/20 py-2 px-2 outline-none text-textColor">
+                                        class="w-full border border-border/20 py-1 px-2 outline-none text-textColor">
                                     <span
                                         class="hover:text-hoverRed transition duration-300 absolute right-4 top-1/2 -translate-y-1/2 text-textColor cursor-pointer">
                                         <i class="fa-solid fa-magnifying-glass"></i>
@@ -172,7 +187,9 @@
                             <i class="fa-solid fa-star"></i>
                         </div>
                         <h2 class="text-3xl font-bold">€ 120.0</h2>
-                        <p class="leading-7">There are many variations of passages of Lorem Ipsumavailable, majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                        <p class="leading-7">There are many variations of passages of Lorem Ipsumavailable, majority
+                            have suffered alteration in some form, by injected humour, or randomised words which don't
+                            look even slightly believable.</p>
                         <hr class="border-border/30">
                         <div class="flex flex-col gap-3 mt-3">
                             <h3 class="text-lg self-start border-b border-border/30 pb-1">Select Color</h3>
