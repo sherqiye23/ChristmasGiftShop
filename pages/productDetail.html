@@ -100,14 +100,14 @@
 
                     <div class="relative min-w-0">
 
-                        <button id="prevProduct" class="absolute z-10 top-0 left-0 lg:left-1/2
+                        <button id="prevProduct" class="absolute z-1 top-0 left-0 lg:left-1/2
                        -translate-y-1/2 lg:-translate-x-1/2
                        w-9 h-9 rounded-full bg-white shadow-md
                        cursor-pointer flex justify-center items-center">
                             <i class="fa-solid fa-chevron-left lg:rotate-90"></i>
                         </button>
 
-                        <div id="productSliderViewport" class="overflow-hidden lg:h-full">
+                        <div id="productSliderViewport" class="overflow-hidden">
 
                             <div id="productSlider" class="flex lg:flex-col gap-5 transition-transform duration-500">
 
@@ -130,7 +130,7 @@
                             </div>
                         </div>
 
-                        <button id="nextProduct" class="absolute z-10 top-0 right-0 lg:top-auto lg:bottom-0
+                        <button id="nextProduct" class="absolute z-1 top-0 right-0 lg:top-auto lg:bottom-0
                        lg:right-auto lg:left-1/2 -translate-y-1/2
                        lg:translate-y-1/2 lg:-translate-x-1/2
                        w-9 h-9 rounded-full bg-white shadow-md
@@ -140,17 +140,13 @@
 
                     </div>
 
-                    <div class="min-w-0">
-                        <img id="mainProductImage" class="w-full h-full object-cover"
+                    <div class="min-w-0 flex items-center justify-center lg:justify-start">
+                        <img id="mainProductImage" class="lg:w-full object-cover"
                             src="../assets/images/index-page/product1-holidayCandle.jpg" alt="Holiday Candle">
                     </div>
 
                     <div class="flex flex-col gap-4 lg:pl-8">
-
-                        <h1 class="text-4xl font-bold">
-                            Holiday Candle
-                        </h1>
-
+                        <h1 class="text-4xl font-bold">Holiday Candle</h1>
                         <div class="flex gap-2 text-yellow-400">
                             <i class="fa-solid fa-star"></i>
                             <i class="fa-solid fa-star"></i>
@@ -158,33 +154,17 @@
                             <i class="fa-solid fa-star"></i>
                             <i class="fa-solid fa-star"></i>
                         </div>
-
-                        <h2 class="text-3xl font-bold">
-                            € 120.0
-                        </h2>
-
-                        <p class="leading-7">
-                            There are many variations of passages of Lorem Ipsum
-                            available, majority have suffered alteration in some
-                            form, by injected humour, or randomised words which
-                            don't look even slightly believable.
-                        </p>
-
+                        <h2 class="text-3xl font-bold">€ 120.0</h2>
+                        <p class="leading-7">There are many variations of passages of Lorem Ipsumavailable, majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
                         <hr class="border-border/30">
-
                         <div class="flex flex-col gap-3 mt-3">
-
-                            <h3 class="text-lg self-start border-b border-border/30 pb-1">
-                                Select Color
-                            </h3>
-
+                            <h3 class="text-lg self-start border-b border-border/30 pb-1">Select Color</h3>
                             <div class="flex items-center gap-3">
-                                <button class="w-6 h-6 rounded-full bg-[#4DB99F] cursor-pointer"></button>
+                                <button class="w-6 h-6 rounded-full bg-detailCyan cursor-pointer"></button>
                                 <button class="w-6 h-6 rounded-full bg-primaryGreen cursor-pointer"></button>
-                                <button class="w-6 h-6 rounded-full bg-[#D00025] cursor-pointer"></button>
-                                <button class="w-6 h-6 rounded-full bg-[#404040] cursor-pointer"></button>
+                                <button class="w-6 h-6 rounded-full bg-hoverRed cursor-pointer"></button>
+                                <button class="w-6 h-6 rounded-full bg-textColor cursor-pointer"></button>
                             </div>
-
                         </div>
 
                         <div class="flex flex-wrap items-center gap-6 mt-7">
@@ -240,6 +220,86 @@
                             <i class="fa-brands fa-pinterest-p cursor-pointer hover:text-primaryGreen transition"></i>
                         </div>
 
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section id="product-info">
+            <div class="bg-sectionBgColor px-4 pb-20">
+                <div class="max-w-main mx-auto text-textColor">
+
+                    <div class="flex flex-wrap items-center gap-5 mb-7 text-sm font-semibold">
+
+                        <button data-tab="moreInfo" class="product-tab relative pb-2 cursor-pointer text-primaryGreen
+                    after:absolute after:bottom-0 after:left-0 after:w-8 after:h-0.5 after:bg-primaryGreen">
+                            MORE INFO
+                        </button>
+
+                        <button data-tab="dataSheet"
+                            class="product-tab relative pb-2 cursor-pointer hover:brightness-70 transition duration-300">
+                            DATA SHEET
+                        </button>
+
+                        <button data-tab="reviews"
+                            class="product-tab relative pb-2 cursor-pointer hover:brightness-70 transition duration-300">
+                            REVIEWS
+                        </button>
+
+                    </div>
+
+                    <div id="moreInfo" class="product-tab-content">
+                        <p class="leading-7">
+                            Fashion has been creating well-designed collections since 2010.
+                            The brand offers feminine designs delivering stylish separates
+                            and statement dresses which have since evolved into a full
+                            ready-to-wear collection in which every item is a vital part
+                            of a woman's wardrobe. The result? Cool, easy, chic looks
+                            with youthful elegance and unmistakable signature style.
+                            All the beautiful pieces are made in Italy and manufactured
+                            with the greatest attention.
+                        </p>
+                    </div>
+
+                    <div id="dataSheet" class="product-tab-content hidden">
+                        <table class="w-full border-collapse">
+                            <tbody>
+                                <tr>
+                                    <td class="w-1/2 border border-border/20 p-3">
+                                        Compositions
+                                    </td>
+                                    <td class="border border-border/20 p-3">
+                                        Cotton
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td class="border border-border/20 p-3">
+                                        Styles
+                                    </td>
+                                    <td class="border border-border/20 p-3">
+                                        Casual
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td class="border border-border/20 p-3">
+                                        Properties
+                                    </td>
+                                    <td class="border border-border/20 p-3">
+                                        Short Sleeve
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div id="reviews" class="product-tab-content hidden">
+                        <button class="bg-textColor text-white font-semibold text-sm
+                               px-2 sm:px-7 py-4 rounded-md cursor-pointer
+                               hover:bg-primaryGreen transition duration-300">
+                            BE THE FIRST TO WRITE YOUR REVIEW!
+                        </button>
                     </div>
 
                 </div>
