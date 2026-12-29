@@ -17,6 +17,7 @@
         crossorigin="anonymous" referrerpolicy="no-referrer">
     <!-- my js -->
     <script src="./assets/js/script.js" defer></script>
+    <script src="./assets/js/indexPage.js" defer></script>
 </head>
 
 <body>
@@ -60,18 +61,54 @@
                                 class="fa-solid fa-bars"></i></span>
                     </div>
                     <div class="md:flex gap-7 justify-center items-center font-semibold text-border hidden">
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a href="index.html">HOME</a></span>
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a href="./pages/shop.html">SHOP</a></span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link"
+                                href="index.html">HOME</a></span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link"
+                                href="./pages/shop.html">SHOP</a></span>
                         <span class="cursor-pointer hover:text-hoverRed transition duration-300">ABOUT</span>
                         <span class="cursor-pointer hover:text-hoverRed transition duration-300">PAGES</span>
                         <span class="cursor-pointer hover:text-hoverRed transition duration-300">BLOG</span>
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a href="./pages/contact.html">CONTACT</a></span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link"
+                                href="./pages/contact.html">CONTACT</a></span>
                     </div>
-                    <div id="searchIcon" class="text-border">
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">
+                    <div id="searchIcon" class="text-border flex items-center justify-center">
+                        <div id="searchBox" class="bg-white hidden">
+                            <div class="max-w-main mx-auto flex justify-end items-center">
+                                <div class="relative w-full">
+                                    <input type="text" placeholder="Search..."
+                                        class="w-full border border-border/20 py-2 px-2 outline-none text-textColor">
+                                    <span
+                                        class="hover:text-hoverRed transition duration-300 absolute right-4 top-1/2 -translate-y-1/2 text-textColor cursor-pointer">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </span>
+                                </div>
+                                <button id="closeSearch"
+                                    class="text-xl text-textColor cursor-pointer hover:text-hoverRed transition duration-300">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <span id="magnifying" class="cursor-pointer hover:text-hoverRed transition duration-300">
                             <i class="fa-solid fa-magnifying-glass"></i>
                         </span>
                     </div>
+                </div>
+                <div id="mobileMenu" class="hidden md:hidden bg-white px-4 py-5 border-t border-border/20">
+
+                    <nav class="flex flex-col gap-5 font-semibold text-border">
+                        <a href="/index.html" class="nav-link hover:text-hoverRed">HOME</a>
+
+                        <a href="/pages/shop.html" class="nav-link hover:text-hoverRed">SHOP</a>
+
+                        <span class="cursor-pointer hover:text-hoverRed">ABOUT</span>
+
+                        <span class="cursor-pointer hover:text-hoverRed">PAGES</span>
+
+                        <span class="cursor-pointer hover:text-hoverRed">BLOG</span>
+
+                        <a href="/pages/contact.html" class="nav-link hover:text-hoverRed">CONTACT</a>
+                    </nav>
+
                 </div>
             </div>
         </div>
@@ -80,7 +117,8 @@
 
     <main>
         <section id="carousel">
-            <div id="carouselBg" class="bg-[url(/assets/images/index-page/slider1-1.jpg)] bg-no-repeat bg-center">
+            <div id="carouselBg"
+                class="cursor-grab active:cursor-grabbing select-none bg-[url(/assets/images/index-page/slider1-1.jpg)] bg-no-repeat bg-center">
                 <div class="max-w-responsive md:max-w-200 mx-auto py-25 text-textColor">
                     <div class="overflow-hidden h-87.5">
                         <div class="flex h-full transition-transform duration-700">
@@ -111,8 +149,7 @@
         </section>
         <section id="discount-opportunities">
             <div class="bg-sectionBgColor">
-                <div
-                    class="max-w-responsive md:max-w-main grid grid-cols-1 lg:grid-cols-2 gap-6 mx-auto py-25 px-4">
+                <div class="max-w-responsive md:max-w-main grid grid-cols-1 lg:grid-cols-2 gap-6 mx-auto py-25 px-4">
                     <div class="relative">
                         <img src="./assets/images/index-page/discount1.jpg" alt="gifts christmas" class="w-full">
                         <div class="absolute top-1/2 right-8 -translate-y-1/2 text-white">
@@ -291,7 +328,8 @@
                 <div class="max-w-responsive md:max-w-187.5 mx-auto py-25 text-textColor">
                     <h1 class="text-center font-bold text-3xl mb-16">Customer Reviews</h1>
                     <div class="overflow-hidden h-87.5">
-                        <div id="reviewSlider" class="flex h-full transition-transform duration-700">
+                        <div id="reviewSlider"
+                            class="cursor-grab active:cursor-grabbing select-none flex h-full transition-transform duration-700">
                             <div class="min-w-full h-full flex flex-col justify-center items-center gap-7">
                                 <img class="rounded-full" src="./assets/images/index-page/profile-picture.jpg"
                                     alt="profile picture">
@@ -499,7 +537,10 @@
     </footer>
 
     <!-- fixed scroll button -->
-    <div id="fixed-scroll-button" class="hidden w-10 h-10 bg-primaryGreen text-white text-xl items-center justify-center fixed bottom-5 sm:bottom-10 right-5 sm:right-10 cursor-pointer"><i class="fa-solid fa-chevron-up"></i></div>
+    <div id="fixed-scroll-button"
+        class="hidden w-10 h-10 bg-primaryGreen text-white text-xl items-center justify-center fixed bottom-5 sm:bottom-10 right-5 sm:right-10 cursor-pointer">
+        <i class="fa-solid fa-chevron-up"></i>
+    </div>
 </body>
 
 </html>

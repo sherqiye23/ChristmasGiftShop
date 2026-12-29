@@ -8,6 +8,7 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-red-500: oklch(63.7% 0.237 25.331);
     --color-red-600: oklch(57.7% 0.245 27.325);
     --color-yellow-400: oklch(85.2% 0.199 91.936);
     --color-gray-500: oklch(55.1% 0.027 264.364);
@@ -219,6 +220,9 @@
   .relative {
     position: relative;
   }
+  .sticky {
+    position: sticky;
+  }
   .top-0 {
     top: 0px;
   }
@@ -233,6 +237,9 @@
   }
   .right-0 {
     right: 0px;
+  }
+  .right-4 {
+    right: calc(var(--spacing) * 4);
   }
   .right-5 {
     right: calc(var(--spacing) * 5);
@@ -423,6 +430,12 @@
   .w-full {
     width: 100%;
   }
+  .max-w-10 {
+    max-width: calc(var(--spacing) * 10);
+  }
+  .max-w-107 {
+    max-width: calc(var(--spacing) * 107);
+  }
   .max-w-250 {
     max-width: calc(var(--spacing) * 250);
   }
@@ -478,6 +491,9 @@
   .transform {
     transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
   }
+  .cursor-grab {
+    cursor: grab;
+  }
   .cursor-pointer {
     cursor: pointer;
   }
@@ -507,6 +523,9 @@
   }
   .justify-center {
     justify-content: center;
+  }
+  .justify-end {
+    justify-content: flex-end;
   }
   .gap-1 {
     gap: var(--spacing);
@@ -637,6 +656,9 @@
   .bg-primaryGreen {
     background-color: var(--color-primaryGreen);
   }
+  .bg-red-500 {
+    background-color: var(--color-red-500);
+  }
   .bg-sectionBgColor {
     background-color: var(--color-sectionBgColor);
   }
@@ -727,6 +749,12 @@
   .py-4 {
     padding-block: calc(var(--spacing) * 4);
   }
+  .py-5 {
+    padding-block: calc(var(--spacing) * 5);
+  }
+  .py-6 {
+    padding-block: calc(var(--spacing) * 6);
+  }
   .py-7 {
     padding-block: calc(var(--spacing) * 7);
   }
@@ -738,6 +766,9 @@
   }
   .pt-25 {
     padding-top: calc(var(--spacing) * 25);
+  }
+  .pr-12 {
+    padding-right: calc(var(--spacing) * 12);
   }
   .pb-1 {
     padding-bottom: var(--spacing);
@@ -801,6 +832,9 @@
   }
   .text-border {
     color: var(--color-border);
+  }
+  .text-hoverRed {
+    color: var(--color-hoverRed);
   }
   .text-primaryGreen {
     color: var(--color-primaryGreen);
@@ -884,6 +918,10 @@
   .outline-none {
     --tw-outline-style: none;
     outline-style: none;
+  }
+  .select-none {
+    -webkit-user-select: none;
+    user-select: none;
   }
   @media (hover: hover) {
     :is(:where(.group):hover .group-hover\:translate-0) {
@@ -969,6 +1007,9 @@
   .focus\:outline-none:focus {
     --tw-outline-style: none;
     outline-style: none;
+  }
+  .active\:cursor-grabbing:active {
+    cursor: grabbing;
   }
   @media (width >= 40rem) {
     .sm\:right-10 {

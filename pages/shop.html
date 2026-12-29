@@ -60,18 +60,35 @@
                                 class="fa-solid fa-bars"></i></span>
                     </div>
                     <div class="md:flex gap-7 justify-center items-center font-semibold text-border hidden">
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link"
                                 href="../index.html">HOME</a></span>
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link"
                                 href="./shop.html">SHOP</a></span>
                         <span class="cursor-pointer hover:text-hoverRed transition duration-300">ABOUT</span>
                         <span class="cursor-pointer hover:text-hoverRed transition duration-300">PAGES</span>
                         <span class="cursor-pointer hover:text-hoverRed transition duration-300">BLOG</span>
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link"
                                 href="./contact.html">CONTACT</a></span>
                     </div>
-                    <div id="searchIcon" class="text-border">
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">
+                    <div id="searchIcon" class="text-border flex items-center justify-center">
+                        <div id="searchBox" class="bg-white hidden">
+                            <div class="max-w-main mx-auto flex justify-end items-center">
+                                <div class="relative w-full">
+                                    <input type="text" placeholder="Search..."
+                                        class="w-full border border-border/20 py-2 px-2 outline-none text-textColor">
+                                    <span
+                                        class="hover:text-hoverRed transition duration-300 absolute right-4 top-1/2 -translate-y-1/2 text-textColor cursor-pointer">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </span>
+                                </div>
+                                <button id="closeSearch"
+                                    class="text-xl text-textColor cursor-pointer hover:text-hoverRed transition duration-300">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                            </div>
+                        </div>
+                        <span id="magnifying" class="cursor-pointer hover:text-hoverRed transition duration-300">
                             <i class="fa-solid fa-magnifying-glass"></i>
                         </span>
                     </div>
