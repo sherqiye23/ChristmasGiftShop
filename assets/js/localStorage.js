@@ -101,3 +101,46 @@ function addToCart(product) {
 
     renderCart();
 }
+
+// add to wishlist
+let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+const wishlistButtons = document.querySelectorAll(".add-to-wishlist");
+
+wishlistButtons.forEach(button => {
+    const card = button.closest(".product-card");
+    const id = card.dataset.id;
+
+    updateWishlistIcon(button, id);
+
+    button.addEventListener("click", () => {
+        const product = {
+            id: id,
+            name: card.querySelector(".product-name").textContent.trim(),
+            price: Number(card.querySelector(".product-price").textContent.replace("$", "").trim()),
+            image: card.querySelector(".product-image").src
+        };
+
+        toggleWishlist(product);
+        updateWishlistIcon(button, id);
+    });
+});
+
+function toggleWishlist(product) {
+    const existingProduct = wishlist.find(item => item.id === product.id);
+
+    if (existingProduct) {
+        wishlist = wishlist.filter(item => item.id !== product.id);
+    } else {
+        wishlist.push(product);
+    }
+
+    localStorage.setItem("wishlist", JSON.stringify(wishlist));
+}
+function updateWishlistIcon(button, id) {
+    const icon = button.querySelector("i");
+    const isFavorite = wishlist.some(item => item.id === id);
+
+    icon.classList.toggle("fa-solid", isFavorite);
+    icon.classList.toggle("fa-regular", !isFavorite);
+}
