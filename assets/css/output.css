@@ -215,6 +215,9 @@
   .pointer-events-none {
     pointer-events: none;
   }
+  .invisible {
+    visibility: hidden;
+  }
   .absolute {
     position: absolute;
   }
@@ -260,6 +263,9 @@
   .bottom-5 {
     bottom: calc(var(--spacing) * 5);
   }
+  .-left-6 {
+    left: calc(var(--spacing) * -6);
+  }
   .left-0 {
     left: 0px;
   }
@@ -277,6 +283,9 @@
   }
   .z-5 {
     z-index: 5;
+  }
+  .z-50 {
+    z-index: 50;
   }
   .mx-auto {
     margin-inline: auto;
@@ -446,6 +455,9 @@
   .w-37\.5 {
     width: calc(var(--spacing) * 37.5);
   }
+  .w-69 {
+    width: calc(var(--spacing) * 69);
+  }
   .w-75 {
     width: calc(var(--spacing) * 75);
   }
@@ -511,6 +523,10 @@
   }
   .-translate-y-1\/2 {
     --tw-translate-y: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-3 {
+    --tw-translate-y: calc(var(--spacing) * 3);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
   .transform {
@@ -807,6 +823,9 @@
   .py-25 {
     padding-block: calc(var(--spacing) * 25);
   }
+  .pt-10 {
+    padding-top: calc(var(--spacing) * 10);
+  }
   .pt-25 {
     padding-top: calc(var(--spacing) * 25);
   }
@@ -911,6 +930,9 @@
   .underline {
     text-decoration-line: underline;
   }
+  .opacity-0 {
+    opacity: 0%;
+  }
   .opacity-10 {
     opacity: 10%;
   }
@@ -952,6 +974,11 @@
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
     transition-duration: var(--tw-duration, var(--default-transition-duration));
   }
+  .transition-all {
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
   .transition-transform {
     transition-property: transform, translate, scale, rotate;
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
@@ -978,10 +1005,23 @@
     user-select: none;
   }
   @media (hover: hover) {
+    :is(:where(.group):hover .group-hover\:visible) {
+      visibility: visible;
+    }
     :is(:where(.group):hover .group-hover\:translate-0) {
       --tw-translate-x: 0px;
       --tw-translate-y: 0px;
       translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    :is(:where(.group):hover .group-hover\:translate-y-0) {
+      --tw-translate-y: 0px;
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    :is(:where(.group):hover .group-hover\:text-hoverRed) {
+      color: var(--color-hoverRed);
+    }
+    :is(:where(.group):hover .group-hover\:opacity-100) {
+      opacity: 100%;
     }
   }
   .after\:absolute::after {
