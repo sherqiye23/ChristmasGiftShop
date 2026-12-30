@@ -34,7 +34,6 @@ nextProduct.addEventListener("click", () => {
 prevProduct.addEventListener("click", () => {
     productSlider.prepend(productSlider.lastElementChild);
 });
-window.addEventListener("resize", updateProductSlider);
 updateProductSlider();
 
 // second section changeable tabs
