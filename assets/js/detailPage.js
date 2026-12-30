@@ -1,13 +1,11 @@
+//#region SECTIONS
+//SLIDERRRRR
 const productSlider = document.getElementById("productSlider");
 const productSliderViewport = document.getElementById("productSliderViewport");
-
 const prevProduct = document.getElementById("prevProduct");
 const nextProduct = document.getElementById("nextProduct");
-
 const thumbnails = document.querySelectorAll(".product-thumbnail");
-
 let productIndex = 0;
-
 const mainProductImage = document.getElementById("mainProductImage");
 
 function updateProductSlider() {
@@ -39,16 +37,12 @@ nextProduct.addEventListener("click", () => {
 prevProduct.addEventListener("click", () => {
     productSlider.prepend(productSlider.lastElementChild);
 });
-
 window.addEventListener("resize", updateProductSlider);
-
 updateProductSlider();
 
-//////////////////////////
-
+// second section changeable tabs
 const productTabs = document.querySelectorAll(".product-tab");
 const productTabContents = document.querySelectorAll(".product-tab-content");
-
 const activeTabClasses = [
     "text-primaryGreen",
     "after:absolute",
@@ -58,22 +52,91 @@ const activeTabClasses = [
     "after:h-0.5",
     "after:bg-primaryGreen"
 ];
-
 productTabs.forEach(tab => {
     tab.addEventListener("click", () => {
-
         productTabs.forEach(item => {
             item.classList.remove(...activeTabClasses);
         });
-
         productTabContents.forEach(content => {
             content.classList.add("hidden");
         });
-
         tab.classList.add(...activeTabClasses);
-
         const tabId = tab.dataset.tab;
-
         document.getElementById(tabId).classList.remove("hidden");
     });
+});
+//#endregion
+
+// get product
+const detailProduct = JSON.parse(localStorage.getItem("detailProduct-shargiya"));
+const detailProductName = document.getElementById("detailProductName");
+const detailProductPrice = document.getElementById("detailProductPrice");
+const detailMainImage = document.getElementById("mainProductImage");
+if (detailProduct) {
+    detailProductName.textContent = detailProduct.name;
+    detailProductPrice.textContent = `$${detailProduct.price.toFixed(2)}`;
+
+    detailMainImage.src = detailProduct.image;
+    detailMainImage.alt = detailProduct.name;
+
+    document.querySelectorAll(".product-thumbnail").forEach(img => {
+        if (img.src === detailMainImage.src) img.remove();
+    });
+}
+
+// select color
+const colorOptions = document.querySelectorAll(".color-option");
+colorOptions.forEach(button => {
+    button.addEventListener("click", () => {
+        colorOptions.forEach(color => {
+            color.textContent = "";
+        });
+        button.textContent = "✓";
+    });
+});
+
+// quantity
+const decreaseQuantity = document.getElementById("decreaseQuantity");
+const increaseQuantity = document.getElementById("increaseQuantity");
+const productQuantity = document.getElementById("productQuantity");
+
+let quantity = 1;
+
+increaseQuantity.addEventListener("click", () => {
+    quantity++;
+    productQuantity.textContent = quantity;
+});
+
+decreaseQuantity.addEventListener("click", () => {
+    if (quantity > 1) {
+        quantity--;
+        productQuantity.textContent = quantity;
+    }
+});
+
+// add to cart
+const detailAddToCart = document.getElementById("detailAddToCart");
+
+detailAddToCart.addEventListener("click", () => {
+    if (!detailProduct) return;
+
+    addToCart({
+        ...detailProduct,
+        quantity: quantity
+    });
+});
+
+// add to wishlist
+const detailWishlist = document.getElementById("detailWishlist");
+
+if (detailProduct) {
+    updateWishlistIcon(detailWishlist, detailProduct.id);
+}
+
+detailWishlist.addEventListener("click", () => {
+    if (!detailProduct) return;
+
+    toggleWishlist(detailProduct);
+
+    updateWishlistIcon(detailWishlist, detailProduct.id);
 });
