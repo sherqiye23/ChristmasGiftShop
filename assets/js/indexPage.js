@@ -48,6 +48,8 @@ function showCarousel(index) {
 
     carouselDots[index].firstElementChild.classList.remove("bg-transparent");
     carouselDots[index].firstElementChild.classList.add("bg-white");
+
+    animateCarouselText();
 }
 
 carouselDots.forEach((dot, index) => {
@@ -62,6 +64,21 @@ enableSliderDrag(
     () => showCarousel((carouselIndex - 1 + images.length) % images.length)
 );
 
+function animateCarouselText() {
+    const texts = document.querySelectorAll(".carousel-text");
+
+    texts.forEach((text, index) => {
+        const distance = index % 2 === 0 ? -80 : 80;
+
+        text.animate([
+            { transform: `translateX(${distance}px)` },
+            { transform: "translateX(0)" }
+        ], {
+            duration: 700,
+            easing: "ease-out"
+        });
+    });
+}
 
 // Index page slider 2
 const reviewSlider = document.getElementById("reviewSlider");
