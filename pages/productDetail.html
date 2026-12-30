@@ -17,8 +17,8 @@
         crossorigin="anonymous" referrerpolicy="no-referrer">
     <!-- my js -->
     <script src="../assets/js/script.js" defer></script>
-    <script src="../assets/js/detailPage.js" defer></script>
     <script src="../assets/js/localStorage.js" defer></script>
+    <script src="../assets/js/detailPage.js" defer></script>
 </head>
 
 <body>
@@ -143,6 +143,8 @@
                         <div id="productSliderViewport" class="overflow-hidden">
 
                             <div id="productSlider" class="flex lg:flex-col gap-5 transition-transform duration-500">
+                                <img class="product-thumbnail cursor-pointer w-[calc((100%-40px)/3)] lg:w-full aspect-square object-cover shrink-0"
+                                    src="../assets/images/index-page/product1-holidayCandle.jpg" alt="Holiday Candle">
 
                                 <img class="product-thumbnail cursor-pointer w-[calc((100%-40px)/3)] lg:w-full aspect-square object-cover shrink-0"
                                     src="../assets/images/index-page/product2-christmasTree.jpg" alt="Christmas Tree">
@@ -179,7 +181,7 @@
                     </div>
 
                     <div class="flex flex-col gap-4 lg:pl-8">
-                        <h1 class="text-4xl font-bold">Holiday Candle</h1>
+                        <h1 id="detailProductName" class="text-4xl font-bold">Holiday Candle</h1>
                         <div class="flex gap-2 text-yellow-400">
                             <i class="fa-solid fa-star"></i>
                             <i class="fa-solid fa-star"></i>
@@ -187,7 +189,7 @@
                             <i class="fa-solid fa-star"></i>
                             <i class="fa-solid fa-star"></i>
                         </div>
-                        <h2 class="text-3xl font-bold">€ 120.0</h2>
+                        <h2 id="detailProductPrice" class="text-3xl font-bold">$ 38.00</h2>
                         <p class="leading-7">There are many variations of passages of Lorem Ipsumavailable, majority
                             have suffered alteration in some form, by injected humour, or randomised words which don't
                             look even slightly believable.</p>
@@ -195,32 +197,35 @@
                         <div class="flex flex-col gap-3 mt-3">
                             <h3 class="text-lg self-start border-b border-border/30 pb-1">Select Color</h3>
                             <div class="flex items-center gap-3">
-                                <button class="w-6 h-6 rounded-full bg-detailCyan cursor-pointer"></button>
-                                <button class="w-6 h-6 rounded-full bg-primaryGreen cursor-pointer"></button>
-                                <button class="w-6 h-6 rounded-full bg-hoverRed cursor-pointer"></button>
-                                <button class="w-6 h-6 rounded-full bg-textColor cursor-pointer"></button>
+                                <button
+                                    class="color-option w-6 h-6 rounded-full bg-detailCyan cursor-pointer text-white"></button>
+                                <button
+                                    class="color-option w-6 h-6 rounded-full bg-primaryGreen cursor-pointer text-white"></button>
+                                <button
+                                    class="color-option w-6 h-6 rounded-full bg-hoverRed cursor-pointer text-white"></button>
+                                <button
+                                    class="color-option w-6 h-6 rounded-full bg-textColor cursor-pointer text-white"></button>
                             </div>
                         </div>
 
                         <div class="flex flex-wrap items-center gap-6 mt-7">
 
-                            <div class="flex items-center justify-between
-                            border border-border/60 rounded-sm
-                            w-27 px-3 py-3">
+                            <div
+                                class="flex items-center justify-between border border-border/60 rounded-sm w-27 px-3 py-3">
 
-                                <button class="cursor-pointer">
+                                <button id="decreaseQuantity" class="cursor-pointer">
                                     <i class="fa-solid fa-chevron-left text-xs"></i>
                                 </button>
 
-                                <span>0</span>
+                                <span id="productQuantity">1</span>
 
-                                <button class="cursor-pointer">
+                                <button id="increaseQuantity" class="cursor-pointer">
                                     <i class="fa-solid fa-chevron-right text-xs"></i>
                                 </button>
 
                             </div>
 
-                            <button class="bg-primaryGreen text-white font-semibold
+                            <button id="detailAddToCart" class="bg-primaryGreen text-white font-semibold
                                px-10 py-3 rounded-sm cursor-pointer
                                hover:brightness-90 transition duration-300">
                                 ADD TO CART
@@ -235,7 +240,8 @@
                                 Email to a friend
                             </button>
 
-                            <button class="flex items-center gap-2 cursor-pointer hover:text-primaryGreen transition">
+                            <button id="detailWishlist"
+                                class="flex items-center gap-2 cursor-pointer hover:text-primaryGreen transition">
                                 <i class="fa-regular fa-heart"></i>
                                 Wishlist
                             </button>

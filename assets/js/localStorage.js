@@ -4,7 +4,7 @@ const miniCart = document.getElementById("miniCart");
 const cartCount = document.getElementById("cartCount");
 const cartProducts = document.getElementById("cartProducts");
 const cartTotal = document.getElementById("cartTotal");
-let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let cart = JSON.parse(localStorage.getItem("cart-shargiya")) || [];
 cartIcon.addEventListener("click", () => {
     miniCart.classList.toggle("hidden");
 });
@@ -58,13 +58,13 @@ function renderCart() {
 function removeFromCart(id) {
     cart = cart.filter(product => String(product.id) !== id);
 
-    localStorage.setItem("cart", JSON.stringify(cart));
+    localStorage.setItem("cart-shargiya", JSON.stringify(cart));
 
     renderCart();
 }
 renderCart();
 
-// add cart
+// add to cart
 const addToCartButtons = document.querySelectorAll(".add-to-cart");
 addToCartButtons.forEach(button => {
     button.addEventListener("click", () => {
@@ -85,18 +85,18 @@ function addToCart(product) {
     const existingProduct = cart.find(item => item.id === product.id);
 
     if (existingProduct) {
-        existingProduct.quantity++;
+        existingProduct.quantity += product.quantity;
     } else {
         cart.push(product);
     }
 
-    localStorage.setItem("cart", JSON.stringify(cart));
+    localStorage.setItem("cart-shargiya", JSON.stringify(cart));
 
     renderCart();
 }
 
 // add to wishlist
-let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+let wishlist = JSON.parse(localStorage.getItem("wishlist-shargiya")) || [];
 const wishlistButtons = document.querySelectorAll(".add-to-wishlist");
 wishlistButtons.forEach(button => {
     const card = button.closest(".product-card");
@@ -125,7 +125,7 @@ function toggleWishlist(product) {
         wishlist.push(product);
     }
 
-    localStorage.setItem("wishlist", JSON.stringify(wishlist));
+    localStorage.setItem("wishlist-shargiya", JSON.stringify(wishlist));
 }
 function updateWishlistIcon(button, id) {
     const icon = button.querySelector("i");
@@ -191,7 +191,7 @@ function renderWishlist() {
         wishlistProducts.innerHTML = `
             <tr>
                 <td colspan="7" class="border border-border/20 py-10">
-                    Your wishlist is empty.
+                    Wishlist is empty.
                 </td>
             </tr>
         `;
@@ -200,7 +200,7 @@ function renderWishlist() {
 function removeFromWishlist(id) {
     wishlist = wishlist.filter(product => product.id !== id);
 
-    localStorage.setItem("wishlist", JSON.stringify(wishlist));
+    localStorage.setItem("wishlist-shargiya", JSON.stringify(wishlist));
 
     renderWishlist();
 }
