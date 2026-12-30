@@ -77,15 +77,37 @@
                                 class="fa-solid fa-bars"></i></span>
                     </div>
                     <div class="md:flex gap-7 justify-center items-center font-semibold text-border hidden">
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a
-                                href="../index.html">HOME</a></span>
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a
-                                href="./shop.html">SHOP</a></span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link" href="../index.html">HOME</a></span>
+                        <div class="relative group cursor-pointer">
+                            <a class="header-link group-hover:text-hoverRed transition duration-300" href="./shop.html">SHOP</a>
+                            <div class="absolute top-full -left-6 pt-10 w-69 z-50 invisible opacity-0 translate-y-3 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                                <div class="bg-white p-6 flex flex-col gap-3 text-border">
+                                    <span class="hover:text-hoverRed transition duration-300">SHOP PAGE</span>
+                                    <span class="hover:text-hoverRed transition duration-300">PRODUCT DETAILS</span>
+                                </div>
+                            </div>
+                        </div>
                         <span class="cursor-pointer hover:text-hoverRed transition duration-300">ABOUT</span>
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">PAGES</span>
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">BLOG</span>
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a
-                                href="./contact.html">CONTACT</a></span>
+                        <div class="relative group cursor-pointer">
+                            <span class="group-hover:text-hoverRed transition duration-300">PAGES</span>
+                            <div class="absolute top-full -left-6 pt-10 w-69 z-50 invisible opacity-0 translate-y-3 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                                <div class="bg-white p-6 flex flex-col gap-3 text-border">
+                                    <span class="hover:text-hoverRed transition duration-300">CART</span>
+                                    <span class="hover:text-hoverRed transition duration-300">CHECKOUT</span>
+                                    <span class="hover:text-hoverRed transition duration-300">WISHLIST</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="relative group cursor-pointer">
+                            <span class="group-hover:text-hoverRed transition duration-300">BLOG</span>
+                            <div class="absolute top-full -left-6 pt-10 w-69 z-50 invisible opacity-0 translate-y-3 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                                <div class="bg-white p-6 flex flex-col gap-3 text-border">
+                                    <span class="hover:text-hoverRed transition duration-300">BLOG PAGE</span>
+                                    <span class="hover:text-hoverRed transition duration-300">BLOG DETAILS</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link" href="./contact.html">CONTACT</a></span>
                     </div>
                     <div id="searchIcon" class="text-border flex items-center justify-center">
                         <div id="searchBox" class="bg-white hidden">

@@ -68,25 +68,45 @@
             </div>
             <!-- second header -->
             <div id="secondHeader" class="mt-5">
-                <div
-                    class="max-w-main mx-auto p-4 flex justify-between items-center border-t border-border border-dashed">
+                <div class="max-w-main mx-auto p-4 flex justify-between items-center border-t border-border border-dashed">
                     <div id="stickyLogo" class="hidden">
                         <img src="./assets/images/logo.png" alt="logo">
                     </div>
                     <div id="hamburgerMenu" class="font-semibold text-border block md:hidden">
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i
-                                class="fa-solid fa-bars"></i></span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><i class="fa-solid fa-bars"></i></span>
                     </div>
                     <div class="md:flex gap-7 justify-center items-center font-semibold text-border hidden">
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link"
-                                href="index.html">HOME</a></span>
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link"
-                                href="./pages/shop.html">SHOP</a></span>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link" href="index.html">HOME</a></span>
+                        <div class="relative group cursor-pointer">
+                            <a class="header-link group-hover:text-hoverRed transition duration-300" href="./pages/shop.html">SHOP</a>
+                            <div class="absolute top-full -left-6 pt-10 w-69 z-50 invisible opacity-0 translate-y-3 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                                <div class="bg-white p-6 flex flex-col gap-3 text-border">
+                                    <span class="hover:text-hoverRed transition duration-300">SHOP PAGE</span>
+                                    <span class="hover:text-hoverRed transition duration-300">PRODUCT DETAILS</span>
+                                </div>
+                            </div>
+                        </div>
                         <span class="cursor-pointer hover:text-hoverRed transition duration-300">ABOUT</span>
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">PAGES</span>
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300">BLOG</span>
-                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link"
-                                href="./pages/contact.html">CONTACT</a></span>
+                        <div class="relative group cursor-pointer">
+                            <span class="group-hover:text-hoverRed transition duration-300">PAGES</span>
+                            <div class="absolute top-full -left-6 pt-10 w-69 z-50 invisible opacity-0 translate-y-3 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                                <div class="bg-white p-6 flex flex-col gap-3 text-border">
+                                    <span class="hover:text-hoverRed transition duration-300">CART</span>
+                                    <span class="hover:text-hoverRed transition duration-300">CHECKOUT</span>
+                                    <span class="hover:text-hoverRed transition duration-300">WISHLIST</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="relative group cursor-pointer">
+                            <span class="group-hover:text-hoverRed transition duration-300">BLOG</span>
+                            <div class="absolute top-full -left-6 pt-10 w-69 z-50 invisible opacity-0 translate-y-3 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                                <div class="bg-white p-6 flex flex-col gap-3 text-border">
+                                    <span class="hover:text-hoverRed transition duration-300">BLOG PAGE</span>
+                                    <span class="hover:text-hoverRed transition duration-300">BLOG DETAILS</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="cursor-pointer hover:text-hoverRed transition duration-300"><a class="header-link" href="./pages/contact.html">CONTACT</a></span>
                     </div>
                     <div id="searchIcon" class="text-border flex items-center justify-center">
                         <div id="searchBox" class="bg-white hidden">
@@ -217,7 +237,8 @@
                                 <h3
                                     class="product-name cursor-pointer text-textColor font-bold text-xl hover:text-primaryGreen transition duration-300 mt-4">
                                     Holiday Candle</h3>
-                                <span class="text-textColor font-200 text-xs"><a href="./pages/shop.html">Catalog</a></span>
+                                <span class="text-textColor font-200 text-xs"><a
+                                        href="./pages/shop.html">Catalog</a></span>
                                 <span class="product-price text-textColor font-bold text-xl">$38</span>
                                 <button
                                     class="add-to-cart cursor-pointer w-37.5 bg-textColor text-white px-4 py-2 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 mt-4">Add
@@ -239,7 +260,8 @@
                                 <h3
                                     class="product-name cursor-pointer text-textColor font-bold text-xl hover:text-primaryGreen transition duration-300 mt-4">
                                     Christmas Tree</h3>
-                                <span class="text-textColor font-200 text-xs"><a href="./pages/shop.html">Catalog</a></span>
+                                <span class="text-textColor font-200 text-xs"><a
+                                        href="./pages/shop.html">Catalog</a></span>
                                 <span class="product-price text-textColor font-bold text-xl">$38</span>
                                 <button
                                     class="add-to-cart cursor-pointer w-37.5 bg-textColor text-white px-4 py-2 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 mt-4">Add
@@ -261,7 +283,8 @@
                                 <h3
                                     class="product-name cursor-pointer text-textColor font-bold text-xl hover:text-primaryGreen transition duration-300 mt-4">
                                     Santa Claus Doll</h3>
-                                <span class="text-textColor font-200 text-xs"><a href="./pages/shop.html">Catalog</a></span>
+                                <span class="text-textColor font-200 text-xs"><a
+                                        href="./pages/shop.html">Catalog</a></span>
                                 <span class="product-price text-textColor font-bold text-xl">$38</span>
                                 <button
                                     class="add-to-cart cursor-pointer w-37.5 bg-textColor text-white px-4 py-2 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 mt-4">Add
@@ -284,7 +307,8 @@
                                 <h3
                                     class="product-name cursor-pointer text-textColor font-bold text-xl hover:text-primaryGreen transition duration-300 mt-4">
                                     Holiday Cap</h3>
-                                <span class="text-textColor font-200 text-xs"><a href="./pages/shop.html">Catalog</a></span>
+                                <span class="text-textColor font-200 text-xs"><a
+                                        href="./pages/shop.html">Catalog</a></span>
                                 <span class="product-price text-textColor font-bold text-xl">$38</span>
                                 <button
                                     class="add-to-cart cursor-pointer w-37.5 bg-textColor text-white px-4 py-2 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 mt-4">Add
@@ -306,7 +330,8 @@
                                 <h3
                                     class="product-name cursor-pointer text-textColor font-bold text-xl hover:text-primaryGreen transition duration-300 mt-4">
                                     Holiday Doll</h3>
-                                <span class="text-textColor font-200 text-xs"><a href="./pages/shop.html">Catalog</a></span>
+                                <span class="text-textColor font-200 text-xs"><a
+                                        href="./pages/shop.html">Catalog</a></span>
                                 <span class="product-price text-textColor font-bold text-xl">$38</span>
                                 <button
                                     class="add-to-cart cursor-pointer w-37.5 bg-textColor text-white px-4 py-2 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 mt-4">Add
@@ -328,7 +353,8 @@
                                 <h3
                                     class="product-name cursor-pointer text-textColor font-bold text-xl hover:text-primaryGreen transition duration-300 mt-4">
                                     Holiday Candle</h3>
-                                <span class="text-textColor font-200 text-xs"><a href="./pages/shop.html">Catalog</a></span>
+                                <span class="text-textColor font-200 text-xs"><a
+                                        href="./pages/shop.html">Catalog</a></span>
                                 <span class="product-price text-textColor font-bold text-xl">$38</span>
                                 <button
                                     class="add-to-cart cursor-pointer w-37.5 bg-textColor text-white px-4 py-2 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 mt-4">Add
