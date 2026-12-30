@@ -711,6 +711,24 @@
   .bg-\[url\(\/assets\/images\/index-page\/testimonial\.png\)\] {
     background-image: url(/assets/images/index-page/testimonial.png);
   }
+  .bg-\[url\(\/assets\/images\/page-banner\/page-banner\.jpg\)\] {
+    background-image: url(/assets/images/page-banner/page-banner.jpg);
+  }
+  .bg-\[url\(\/assets\/images\/page-banner\/shop-page-banner\.jpg\)\] {
+    background-image: url(/assets/images/page-banner/shop-page-banner.jpg);
+  }
+  .bg-\[url\(\/assets\/images\/page\/shop-page-banner\.jpg\)\] {
+    background-image: url(/assets/images/page/shop-page-banner.jpg);
+  }
+  .bg-\[url\(\/assets\/images\/shop-page-banner\/page-banner\.jpg\)\] {
+    background-image: url(/assets/images/shop-page-banner/page-banner.jpg);
+  }
+  .bg-\[url\(\/assets\/images\/shop-page-banner\/shop-page-banner\.jpg\)\] {
+    background-image: url(/assets/images/shop-page-banner/shop-page-banner.jpg);
+  }
+  .bg-\[url\(\/assets\/images\/shop-page\/page-banner\.jpg\)\] {
+    background-image: url(/assets/images/shop-page/page-banner.jpg);
+  }
   .bg-\[url\(\/assets\/images\/shop-page\/shop-page-banner\.jpg\)\] {
     background-image: url(/assets/images/shop-page/shop-page-banner.jpg);
   }

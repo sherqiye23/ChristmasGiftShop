@@ -9,7 +9,7 @@
     <link rel="shortcut icon" href="../assets/images/favicon.ico" type="image/x-icon">
     <!-- my css -->
     <link rel="stylesheet" href="../assets/css/base.css">
-    <link rel="stylesheet" href="../assets/css/index-page.css">
+    <link rel="stylesheet" href="./assets/css/sticky-header.css">
     <link rel="stylesheet" href="../assets/css/output.css">
     <!-- font awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
@@ -50,14 +50,17 @@
                             <i class="fa-solid fa-cart-shopping"></i>
                             <sup id="cartCount">0</sup>
                         </button>
-                        <div id="miniCart" class="hidden absolute top-full -right-15 sm:right-0 mt-3 w-75 sm:w-87.5 bg-white p-6 z-5 shadow-[0_0_15px_rgba(0,0,0,0.1)] text-textColor font-normal text-base">
+                        <div id="miniCart"
+                            class="hidden absolute top-full -right-15 sm:right-0 mt-3 w-75 sm:w-87.5 bg-white p-6 z-5 shadow-[0_0_15px_rgba(0,0,0,0.1)] text-textColor font-normal text-base">
                             <div id="cartProducts" class="flex flex-col gap-5 max-h-80 overflow-y-auto">
                             </div>
                             <div class="flex justify-between items-center my-5">
                                 <span>TOTAL</span>
                                 <span id="cartTotal">$0.00</span>
                             </div>
-                            <button class="w-full bg-hoverRed text-white py-3 font-bold cursor-pointer hover:bg-red-700 transition duration-300">CHECK OUT</button>
+                            <button
+                                class="w-full bg-hoverRed text-white py-3 font-bold cursor-pointer hover:bg-red-700 transition duration-300">CHECK
+                                OUT</button>
                         </div>
                     </div>
                 </div>
@@ -114,7 +117,7 @@
 
     <main>
         <section id="shop-page-banner">
-            <div class="bg-[url(/assets/images/shop-page/shop-page-banner.jpg)] bg-no-repeat bg-center">
+            <div class="bg-[url(/assets/images/page-banner/page-banner.jpg)] bg-no-repeat bg-center">
                 <div class="max-w-responsive md:max-w-200 mx-auto py-25">
                     <div class="h-50">
                         <div class="flex h-full justify-center items-center text-white">
@@ -265,13 +268,15 @@
                         </div>
                     </div>
                     <div class="flex justify-center items-center gap-7 italic mt-12.5 text-textColor">
-                        <span class="flex justify-center items-center rounded-sm w-7 h-7 bg-sliderNum cursor-pointer">1</span>
+                        <span
+                            class="flex justify-center items-center rounded-sm w-7 h-7 bg-sliderNum cursor-pointer">1</span>
                         <span class="cursor-pointer">2</span>
                         <span class="cursor-pointer">3</span>
                         <span class="cursor-pointer">4</span>
                         <span class="cursor-pointer">5</span>
                         <span class="cursor-pointer">6</span>
-                        <span class="text-sm flex justify-center items-center text-white bg-textColor rounded-sm w-7 h-7 hover:bg-primaryGreen cursor-pointer">
+                        <span
+                            class="text-sm flex justify-center items-center text-white bg-textColor rounded-sm w-7 h-7 hover:bg-primaryGreen cursor-pointer">
                             <i class="fa-solid fa-chevron-right"></i>
                         </span>
                     </div>
@@ -366,7 +371,8 @@
     <!-- fixed scroll button -->
     <div id="fixed-scroll-button"
         class="hidden w-10 h-10 bg-primaryGreen text-white text-xl items-center justify-center fixed bottom-5 sm:bottom-10 right-5 sm:right-10 cursor-pointer">
-        <i class="fa-solid fa-chevron-up"></i></div>
+        <i class="fa-solid fa-chevron-up"></i>
+    </div>
 </body>
 
 </html>

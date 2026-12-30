@@ -25,7 +25,6 @@ function enableSliderDrag(element, onNext, onPrev) {
     });
 }
 
-
 // Index page slider 1
 const carouselBg = document.getElementById("carouselBg");
 const carouselDots = document.querySelectorAll(".carousel-dot");
