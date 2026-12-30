@@ -4,16 +4,13 @@ const productSlider = document.getElementById("productSlider");
 const productSliderViewport = document.getElementById("productSliderViewport");
 const prevProduct = document.getElementById("prevProduct");
 const nextProduct = document.getElementById("nextProduct");
-const thumbnails = document.querySelectorAll(".product-thumbnail");
-let productIndex = 0;
 const mainProductImage = document.getElementById("mainProductImage");
 
 function updateProductSlider() {
+    const thumbnails = productSlider.querySelectorAll(".product-thumbnail");
     const isDesktop = window.innerWidth >= 1024;
 
-    thumbnails.forEach(img => {
-        img.style.height = "";
-    });
+    thumbnails.forEach(img => {img.style.height = "";});
 
     if (isDesktop) {
         const height = mainProductImage.offsetHeight;
@@ -75,14 +72,28 @@ const detailMainImage = document.getElementById("mainProductImage");
 if (detailProduct) {
     detailProductName.textContent = detailProduct.name;
     detailProductPrice.textContent = `$${detailProduct.price.toFixed(2)}`;
-
     detailMainImage.src = detailProduct.image;
     detailMainImage.alt = detailProduct.name;
-
     document.querySelectorAll(".product-thumbnail").forEach(img => {
-        if (img.src === detailMainImage.src) img.remove();
+        if (img.dataset.id === String(detailProduct.id)) {
+            img.remove();
+        }
     });
 }
+
+// select product from slider
+document.querySelectorAll(".product-thumbnail").forEach(img => {
+    img.addEventListener("click", () => {
+        const product = {
+            id: img.dataset.id,
+            name: img.alt,
+            price: Number(img.dataset.price),
+            image: img.src
+        };
+        localStorage.setItem("detailProduct-shargiya", JSON.stringify(product));
+        window.location.reload();
+    });
+});
 
 // select color
 const colorOptions = document.querySelectorAll(".color-option");
