@@ -4,13 +4,10 @@ const miniCart = document.getElementById("miniCart");
 const cartCount = document.getElementById("cartCount");
 const cartProducts = document.getElementById("cartProducts");
 const cartTotal = document.getElementById("cartTotal");
-
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
-
 cartIcon.addEventListener("click", () => {
     miniCart.classList.toggle("hidden");
 });
-
 function renderCart() {
     cartProducts.innerHTML = "";
 
@@ -58,7 +55,6 @@ function renderCart() {
     cartCount.textContent = count;
     cartTotal.textContent = `$${total.toFixed(2)}`;
 }
-
 function removeFromCart(id) {
     cart = cart.filter(product => String(product.id) !== id);
 
@@ -66,12 +62,10 @@ function removeFromCart(id) {
 
     renderCart();
 }
-
 renderCart();
 
 // add cart
 const addToCartButtons = document.querySelectorAll(".add-to-cart");
-
 addToCartButtons.forEach(button => {
     button.addEventListener("click", () => {
         const card = button.closest(".product-card");
@@ -87,7 +81,6 @@ addToCartButtons.forEach(button => {
         addToCart(product);
     });
 });
-
 function addToCart(product) {
     const existingProduct = cart.find(item => item.id === product.id);
 
@@ -104,9 +97,7 @@ function addToCart(product) {
 
 // add to wishlist
 let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
-
 const wishlistButtons = document.querySelectorAll(".add-to-wishlist");
-
 wishlistButtons.forEach(button => {
     const card = button.closest(".product-card");
     const id = card.dataset.id;
@@ -125,7 +116,6 @@ wishlistButtons.forEach(button => {
         updateWishlistIcon(button, id);
     });
 });
-
 function toggleWishlist(product) {
     const existingProduct = wishlist.find(item => item.id === product.id);
 
@@ -144,3 +134,84 @@ function updateWishlistIcon(button, id) {
     icon.classList.toggle("fa-solid", isFavorite);
     icon.classList.toggle("fa-regular", !isFavorite);
 }
+
+// get wishlist
+const wishlistProducts = document.getElementById("wishlistProducts");
+function renderWishlist() {
+    if (!wishlistProducts) return;
+
+    wishlistProducts.innerHTML = "";
+
+    wishlist.forEach((product, index) => {
+        wishlistProducts.innerHTML += `
+            <tr>
+                <td class="border border-border/20 p-4">
+                    ${index + 1}
+                </td>
+                <td class="border border-border/20 p-4">
+                    <img src="${product.image}"
+                        alt="${product.name}"
+                        class="w-20 sm:w-30 object-cover mx-auto">
+                </td>
+
+                <td class="border border-border/20 p-4">
+                    <span class="text-xl cursor-pointer hover:text-hoverRed transition duration-300">
+                        ${product.name}
+                    </span>
+                </td>
+
+                <td class="border border-border/20 p-4 text-green-500">
+                    IN STOCK
+                </td>
+
+                <td class="border border-border/20 p-4">
+                    $${product.price.toFixed(2)}
+                </td>
+
+                <td class="border border-border/20 p-4">
+                    <button
+                        onclick="addWishlistToCart('${product.id}')"
+                        class="cursor-pointer bg-textColor text-white px-6 py-3 rounded-md font-semibold hover:bg-primaryGreen transition duration-300 whitespace-nowrap">
+                        ADD TO CART
+                    </button>
+                </td>
+
+                <td class="border border-border/20 p-4">
+                    <button
+                        onclick="removeFromWishlist('${product.id}')"
+                        class="cursor-pointer text-border hover:text-hoverRed transition duration-300">
+                        <i class="fa-regular fa-trash-can"></i>
+                    </button>
+                </td>
+            </tr>
+        `;
+    });
+
+    if (wishlist.length === 0) {
+        wishlistProducts.innerHTML = `
+            <tr>
+                <td colspan="7" class="border border-border/20 py-10">
+                    Your wishlist is empty.
+                </td>
+            </tr>
+        `;
+    }
+}
+function removeFromWishlist(id) {
+    wishlist = wishlist.filter(product => product.id !== id);
+
+    localStorage.setItem("wishlist", JSON.stringify(wishlist));
+
+    renderWishlist();
+}
+function addWishlistToCart(id) {
+    const product = wishlist.find(item => item.id === id);
+
+    if (!product) return;
+
+    addToCart({
+        ...product,
+        quantity: 1
+    });
+}
+renderWishlist();

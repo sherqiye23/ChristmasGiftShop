@@ -13,6 +13,7 @@
     --color-red-600: oklch(57.7% 0.245 27.325);
     --color-red-700: oklch(50.5% 0.213 27.518);
     --color-yellow-400: oklch(85.2% 0.199 91.936);
+    --color-green-500: oklch(72.3% 0.219 149.579);
     --color-gray-500: oklch(55.1% 0.027 264.364);
     --color-black: #000;
     --color-white: #fff;
@@ -241,35 +242,8 @@
   .top-full {
     top: 100%;
   }
-  .-right-1 {
-    right: calc(var(--spacing) * -1);
-  }
-  .-right-2 {
-    right: calc(var(--spacing) * -2);
-  }
-  .-right-5 {
-    right: calc(var(--spacing) * -5);
-  }
-  .-right-10 {
-    right: calc(var(--spacing) * -10);
-  }
   .-right-15 {
     right: calc(var(--spacing) * -15);
-  }
-  .-right-17 {
-    right: calc(var(--spacing) * -17);
-  }
-  .-right-20 {
-    right: calc(var(--spacing) * -20);
-  }
-  .-right-25 {
-    right: calc(var(--spacing) * -25);
-  }
-  .-right-30 {
-    right: calc(var(--spacing) * -30);
-  }
-  .-right-50 {
-    right: calc(var(--spacing) * -50);
   }
   .right-0 {
     right: 0px;
@@ -298,23 +272,11 @@
   .left-8 {
     left: calc(var(--spacing) * 8);
   }
-  .left-10 {
-    left: calc(var(--spacing) * 10);
-  }
   .z-1 {
     z-index: 1;
   }
   .z-5 {
     z-index: 5;
-  }
-  .z-10 {
-    z-index: 10;
-  }
-  .z-11 {
-    z-index: 11;
-  }
-  .z-50 {
-    z-index: 50;
   }
   .mx-auto {
     margin-inline: auto;
@@ -433,9 +395,6 @@
   .h-150 {
     height: calc(var(--spacing) * 150);
   }
-  .h-auto {
-    height: auto;
-  }
   .h-full {
     height: 100%;
   }
@@ -472,8 +431,14 @@
   .w-20 {
     width: calc(var(--spacing) * 20);
   }
+  .w-25 {
+    width: calc(var(--spacing) * 25);
+  }
   .w-27 {
     width: calc(var(--spacing) * 27);
+  }
+  .w-30 {
+    width: calc(var(--spacing) * 30);
   }
   .w-37 {
     width: calc(var(--spacing) * 37);
@@ -481,38 +446,14 @@
   .w-37\.5 {
     width: calc(var(--spacing) * 37.5);
   }
-  .w-70 {
-    width: calc(var(--spacing) * 70);
-  }
-  .w-73 {
-    width: calc(var(--spacing) * 73);
-  }
   .w-75 {
     width: calc(var(--spacing) * 75);
-  }
-  .w-78 {
-    width: calc(var(--spacing) * 78);
-  }
-  .w-80 {
-    width: calc(var(--spacing) * 80);
-  }
-  .w-87 {
-    width: calc(var(--spacing) * 87);
-  }
-  .w-87\.5 {
-    width: calc(var(--spacing) * 87.5);
   }
   .w-\[calc\(\(100\%-40px\)\/3\)\] {
     width: calc((100% - 40px) / 3);
   }
   .w-full {
     width: 100%;
-  }
-  .max-w-10 {
-    max-width: calc(var(--spacing) * 10);
-  }
-  .max-w-107 {
-    max-width: calc(var(--spacing) * 107);
   }
   .max-w-250 {
     max-width: calc(var(--spacing) * 250);
@@ -525,6 +466,9 @@
   }
   .min-w-0 {
     min-width: 0px;
+  }
+  .min-w-225 {
+    min-width: calc(var(--spacing) * 225);
   }
   .min-w-full {
     min-width: 100%;
@@ -647,6 +591,9 @@
   .overflow-hidden {
     overflow: hidden;
   }
+  .overflow-x-auto {
+    overflow-x: auto;
+  }
   .overflow-y-auto {
     overflow-y: auto;
   }
@@ -716,15 +663,6 @@
   .border-white {
     border-color: var(--color-white);
   }
-  .bg-\[\#4DB99F\] {
-    background-color: #4DB99F;
-  }
-  .bg-\[\#404040\] {
-    background-color: #404040;
-  }
-  .bg-\[\#D00025\] {
-    background-color: #D00025;
-  }
   .bg-black {
     background-color: var(--color-black);
   }
@@ -742,12 +680,6 @@
   }
   .bg-primaryGreen {
     background-color: var(--color-primaryGreen);
-  }
-  .bg-red-300 {
-    background-color: var(--color-red-300);
-  }
-  .bg-red-500 {
-    background-color: var(--color-red-500);
   }
   .bg-sectionBgColor {
     background-color: var(--color-sectionBgColor);
@@ -845,11 +777,11 @@
   .py-5 {
     padding-block: calc(var(--spacing) * 5);
   }
-  .py-6 {
-    padding-block: calc(var(--spacing) * 6);
-  }
   .py-7 {
     padding-block: calc(var(--spacing) * 7);
+  }
+  .py-10 {
+    padding-block: calc(var(--spacing) * 10);
   }
   .py-20 {
     padding-block: calc(var(--spacing) * 20);
@@ -859,9 +791,6 @@
   }
   .pt-25 {
     padding-top: calc(var(--spacing) * 25);
-  }
-  .pr-12 {
-    padding-right: calc(var(--spacing) * 12);
   }
   .pb-1 {
     padding-bottom: var(--spacing);
@@ -931,8 +860,14 @@
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
   }
+  .whitespace-nowrap {
+    white-space: nowrap;
+  }
   .text-border {
     color: var(--color-border);
+  }
+  .text-green-500 {
+    color: var(--color-green-500);
   }
   .text-hoverRed {
     color: var(--color-hoverRed);
@@ -1128,11 +1063,11 @@
     .sm\:mt-6 {
       margin-top: calc(var(--spacing) * 6);
     }
+    .sm\:w-30 {
+      width: calc(var(--spacing) * 30);
+    }
     .sm\:w-87\.5 {
       width: calc(var(--spacing) * 87.5);
-    }
-    .sm\:w-full {
-      width: 100%;
     }
     .sm\:px-7 {
       padding-inline: calc(var(--spacing) * 7);
@@ -1223,9 +1158,6 @@
     }
     .lg\:left-1\/2 {
       left: calc(1 / 2 * 100%);
-    }
-    .lg\:h-full {
-      height: 100%;
     }
     .lg\:w-full {
       width: 100%;
