@@ -14,8 +14,10 @@ window.addEventListener("scroll", function () {
 
 // active tab
 const headerLinks = document.querySelectorAll(".header-link");
+const currentPage = window.location.pathname.split("/").pop() || "index.html";
+
 headerLinks.forEach(link => {
-    if (link.pathname === window.location.pathname) {
+    if (link.pathname.split("/").pop() === currentPage) {
         link.classList.add("text-hoverRed");
     }
 });

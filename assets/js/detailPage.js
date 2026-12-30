@@ -64,7 +64,17 @@ productTabs.forEach(tab => {
 //#endregion
 
 // get product
-const detailProduct = JSON.parse(localStorage.getItem("detailProduct-shargiya"));
+let detailProduct = JSON.parse(localStorage.getItem("detailProduct-shargiya"));
+if (!detailProduct) {
+    const firstProduct = document.querySelector(".product-thumbnail");
+    detailProduct = {
+        id: firstProduct.dataset.id,
+        name: firstProduct.alt,
+        price: Number(firstProduct.dataset.price),
+        image: firstProduct.src
+    };
+    localStorage.setItem("detailProduct-shargiya", JSON.stringify(detailProduct));
+}
 const detailProductName = document.getElementById("detailProductName");
 const detailProductPrice = document.getElementById("detailProductPrice");
 const detailMainImage = document.getElementById("mainProductImage");
